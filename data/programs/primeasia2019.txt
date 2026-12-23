@@ -1,0 +1,18 @@
+# PrimeAsia 2019, held with APCCAS 2019
+# source: https://doi.org/10.1109/primeasia47521.2019.8950727; https://doi.org/10.1109/primeasia47521.2019.8950679; https://doi.org/10.1109/primeasia47521.2019.8950728; https://doi.org/10.1109/primeasia47521.2019.8950697; https://doi.org/10.1109/primeasia47521.2019.8950691; https://doi.org/10.1109/primeasia47521.2019.8950715; https://doi.org/10.1109/primeasia47521.2019.8950719; https://doi.org/10.1109/primeasia47521.2019.8950742; https://doi.org/10.1109/primeasia47521.2019.8950699; https://doi.org/10.1109/primeasia47521.2019.8950721; https://doi.org/10.1109/primeasia47521.2019.8950733; https://doi.org/10.1109/primeasia47521.2019.8950749; https://doi.org/10.1109/primeasia47521.2019.8950745; https://doi.org/10.1109/primeasia47521.2019.8950738 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-23.
+# GAP: no sessions or session chairs yet.
+A Compact 10-bit Nonbinary Weighted Switched Capacitor Integrator Based SAR ADC Architecture | Kalpana G Bhat {Kalpana G Bhat Dblpdgcxbgif}; T Laxminidhi {T Laxminidhi Dblpeexice}; M S Bhat {M S Bhat Dblpcgxcaja}
+Analysis of LMS Gain Variation in DTC-Based Fractional-N Digital PLLs | Tuan Minh Vo {Tuan Minh Vo Dblpcagxibhd}
+A Time-based ADC for Read-Modify-Write in Ferroelectric-FET Based Pseudo-Crossbar Arrays | Gopabandhu Hota {Gopabandhu Hota Dblpcbdxhgdg}; Arijit Raychowdhury {Arijit Raychowdhury Dblpgaxeeea}
+A high efficiency, fast response buck converter for low voltage applications | M S Sunita; B S Rakshitha; K Sankirthana; Shashidhar Tantry {Shashidhar Tantry Dblpejxigai}
+A Unity-Gain FDNR Approach to a Six-Component Sinusoidal Oscillator Based on a Single Op-Amp | Navaneet Shukla; Banlue Srisuchinwong {Banlue Srisuchinwong Dblpjbxbbcij}
+The simplest and efficient form of Spiking Neuron | Muralidhar Gadamsetty; Binsu J Kailath {Binsu J Kailath Dblpbibxeifh}
+A HSMDAQ System for EstimatingTransfer Function of a DC motor | Falih S. M. Al Khafaji; W. Z. Wan Hasan; M. M. Isa; N. Sulaiman
+Efficient Approximate Image Processor with Low-part Stochastic Computing | Hounghun Joe {Hounghun Joe Dblpcdgxhbjg}; Youngmin Kim {Youngmin Kim Dblpgbxjgaf}
+RNS-To-Binary converters for New Three-moduli sets {2k, 2k-1, 2k(2k-1)+ 1} and {2k, 2k-1, 2k(2k-1)-1} | P. S. Phalguna {P. S. Phalguna Dblpcdbxdffj}; Dattaguru. V. Kamat {Dattaguru. V. Kamat Dblpbcixeedg}; P. V. Ananda Mohan {P. V. Ananda Mohan Dblpbixchce}
+Residue-to-Binary converters for the seven moduli set {2n-5-1, 2n-3-1, 2n-2+1, 2n-1-1, 2n-1+1, 2n, 2n+1} for n even | M. V. N. Madhavi Latha; Rashmi Ramesh Rachh {Rashmi Ramesh Rachh Dblpbgcxegai}; P. V. Ananda Mohan {P. V. Ananda Mohan Dblpbixchce}
+An Efficient Method for Finding All Characteristic Curves of Piecewise-Linear Resistive Circuits Using Integer Programming | Takumi Kuramoto; Kiyotaka Yamamura {Kiyotaka Yamamura Dblpefxeeec}
+A Condition for Unbiased Direction-of-Arrival Estimation with Toeplitz Decorrelation Techniques | Andre Martin McDonald {Andre Martin McDonald Dblpbhexeage}; Michaël Antonie van Wyk {Michaël Antonie van Wyk Dblpeexeagd}
+Algebraic Analysis of Toeplitz Decorrelation Techniques for Direction-of-Arrival Estimation | Frans Shafuda; Andre Martin McDonald {Andre Martin McDonald Dblpbhexeage}; Michaël Antonie van Wyk {Michaël Antonie van Wyk Dblpeexeagd}; Jaco Versfeld {Jaco Versfeld Dblpeixiiga}
+A Power-Efficient Soft Error Hardened Latch Design with In-Situ Error Detection Capability | Saki Tajima {Saki Tajima Dblpcbcxhdad}; Masao Yanagisawa {Masao Yanagisawa Dblphhxddjg}; Youhua Shi {Youhua Shi Dblpfjxcfh}

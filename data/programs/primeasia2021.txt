@@ -1,0 +1,8 @@
+# PrimeAsia 2021, held with APCCAS 2021
+# source: the programme book of APCCAS 2021 (attend.ieee.org/apccas-2021); https://doi.org/10.1109/primeasia51450.2021.9701453; https://doi.org/10.1109/primeasia51450.2021.9701468; https://doi.org/10.1109/primeasia51450.2021.9701467; https://doi.org/10.1109/primeasia51450.2021.9701472 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-23.
+@session PrimeAsia 2021 | Mohd Nazim Bin Mohtar {Mohd Nazim Bin Mohtar Dblpddhxcifb}
+A 585mV, 16.6fJ/cycle, 0.2μW Variation Tolerant Scannable Hybrid Flip-Flop in 65nm CMOS LSTP | Sayandip Kar; Anuj Grover {Anuj Grover Dblpbfgxeafe}
+A 65-nm CMOS 0.4 V 49.6 nW Voltage Monitor for Small-Form-Factor Biomedical IoT Applications | Xinyang Yu {Xinyang Yu Dblpcggxgbhd}; Guowei Chen {Guowei Chen Dblpiixebhc}; Yue Wang {Yue Wang Dblpddxeicc}; Xujiaming Chen {Xujiaming Chen Dblpdbdxebag}; Kiichi Niitsu {Kiichi Niitsu Dblphjxcice}
+Double Deposition Technique of Thin Film Organic Semiconductor: Effect on Optical and Morphology Properties | Nur Zuraihan Abd Wahab {Nur Zuraihan Abd Wahab Dblpbicxfhhf}; Mohd Nazim Mohtar {M. N. Mohtar Dblpbiaxggde}; Ahmad Ghadafi Ismail {Ahmad Ghadafi Ismail Dblpdfexbbae}; Roslina Mohd Sidek {Roslina Mohd Sidek Dblpjhxhcab}; Suhaidi Shafie {Suhaidi Shafie Dblpjaxbaiic}; Muhammad Mahyiddin Ramli
+Review of 3D Networks-On-Chip Simulators and Plugins | Ahmed Abbas Jasim Al-Hchaimi {Ahmed Abbas Jasim Al-Hchaimi Dblpddhxcjie}; Wameedh Nazar Flayyih {Wameedh Nazar Flayyih Dblpjdxjajd}; Fazirulhisyam Hashim {Fazirulhisyam Hashim Dblphcxcicb}; Mohd Shahrizal Rusli {Mohd Shahrizal Rusli Dblpbejxfgeg}; Fakhrul Zaman Rokhani {F. Z. Rokhani Dblpcexgjcb}

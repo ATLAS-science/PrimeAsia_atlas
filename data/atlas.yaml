@@ -1,0 +1,28 @@
+# Settings of the PrimeAsia atlas. Read by tools/build_atlas.py.
+id: primeasia
+short: "PrimeAsia"
+name: "IEEE Asia Pacific Conference on Postgraduate Research in Microelectronics and Electronics"
+edition_word: conference
+repo: https://github.com/ATLAS-science/PrimeAsia_atlas
+site: https://atlas-science.github.io/PrimeAsia_atlas/
+intro: >-
+  Every circle is a person who took part in PrimeAsia, the IEEE Asia Pacific Conference on Postgraduate Research in Microelectronics and Electronics:
+  a meeting where students who prepare a master's or a doctoral thesis show their first results in electronics.
+  For example, a student designs a small chip that measures temperature, reports how exact it is, and hears the advice of
+  experienced engineers. PrimeAsia started in 2009 as the Asian sister of the European conference PRIME. Until 2017 it met
+  on its own; since 2018 it has been held together with APCCAS, the IEEE conference on circuits and systems of Asia and
+  the Pacific, with a book of papers of its own. In 2024 it was one session of APCCAS, so its papers of that year are there.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from the records of IEEE in Crossref, because dblp, the computer science bibliography, has no PrimeAsia.
+  The people are matched with dblp, which gives every author an id of their own, when only one person fits.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the sessions, chairs and keynotes of all years but 2012 and 2021; a meeting of 2025, for which papers
+  were called, but no book is known.
+talks_note: >-
+  Keynotes and session chairs are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.
+kinds:                        # the poster sessions present ordinary papers of the proceedings
+  paper: ["Poster"]

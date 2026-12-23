@@ -1,0 +1,26 @@
+# All PrimeAsia workshops. host = the bigger conference it was held together with: apccas = APCCAS (IEEE Asia Pacific Conference on Circuits and Systems).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (no field: it met on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2009, dates: "January 19-21, 2009", place: "Shanghai, China", web: "https://doi.org/10.1109/primeasia15766.2009", program: "primeasia2009.txt", checked: true}   #  PrimeAsia
+- {n: 2, year: 2010, dates: "September 22-24, 2010", place: "Shanghai, China", web: "https://doi.org/10.1109/primeasia16935.2010", program: "primeasia2010.txt", checked: true}   #  PrimeAsia
+- {n: 3, year: 2011, dates: "October 6-7, 2011", place: "Macau, China", web: "https://doi.org/10.1109/primeasia19458.2011", program: "primeasia2011.txt", checked: true}   #  PrimeAsia
+- {n: 4, year: 2012, dates: "December 5-7, 2012", place: "Hyderabad, India", web: "https://doi.org/10.1109/primeasia30318.2012", program: "primeasia2012.txt", checked: true}   #  PrimeAsia
+- {n: 5, year: 2013, dates: "December 19-21, 2013", place: "Visakhapatnam, India", web: "https://doi.org/10.1109/primeasia33029.2013", program: "primeasia2013.txt", checked: true}   #  PrimeAsia
+- {n: 6, year: 2015, dates: "November 27-29, 2015", place: "Hyderabad, India", web: "https://doi.org/10.1109/primeasia36524.2015", program: "primeasia2015.txt", checked: true}   #  PrimeAsia
+- {n: 7, year: 2017, dates: "October 31 - November 2, 2017", place: "Kuala Lumpur, Malaysia", web: "https://doi.org/10.1109/primeasia40056.2017", program: "primeasia2017.txt", checked: true}   #  PrimeAsia
+- {n: 8, year: 2018, dates: "October 26-30, 2018", place: "Chengdu, China", web: "https://doi.org/10.1109/primeasia45858.2018", program: "primeasia2018.txt", checked: true, host: apccas}   #  PrimeAsia
+- {n: 9, year: 2019, dates: "November 11-14, 2019", place: "Bangkok, Thailand", web: "https://doi.org/10.1109/primeasia47521.2019", program: "primeasia2019.txt", checked: true, host: apccas}   #  PrimeAsia
+- {n: 10, year: 2021, dates: "November 24-26, 2021", place: "Penang, Malaysia", web: "https://doi.org/10.1109/primeasia51450.2021", program: "primeasia2021.txt", checked: true, host: apccas}   #  PrimeAsia
+- {n: 11, year: 2022, dates: "November 11-13, 2022", place: "Shenzhen, China", web: "https://doi.org/10.1109/primeasia56064.2022", program: "primeasia2022.txt", checked: true, host: apccas}   #  PrimeAsia
+- {n: 12, year: 2023, dates: "November 19-22, 2023", place: "Hyderabad, India", web: "https://doi.org/10.1109/primeasia60757.2023", program: "primeasia2023.txt", checked: true, host: apccas}   #  PrimeAsia

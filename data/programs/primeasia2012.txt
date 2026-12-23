@@ -1,0 +1,69 @@
+# PrimeAsia 2012
+# source: https://www.proceedings.com/17362.html; https://doi.org/10.1109/primeasia.2012.6458617; https://doi.org/10.1109/primeasia.2012.6458618; https://doi.org/10.1109/primeasia.2012.6458619; https://doi.org/10.1109/primeasia.2012.6458620; https://doi.org/10.1109/primeasia.2012.6458621; https://doi.org/10.1109/primeasia.2012.6458622; https://doi.org/10.1109/primeasia.2012.6458623; https://doi.org/10.1109/primeasia.2012.6458624; https://doi.org/10.1109/primeasia.2012.6458625; https://doi.org/10.1109/primeasia.2012.6458626; https://doi.org/10.1109/primeasia.2012.6458627; https://doi.org/10.1109/primeasia.2012.6458628; https://doi.org/10.1109/primeasia.2012.6458629; https://doi.org/10.1109/primeasia.2012.6458630; https://doi.org/10.1109/primeasia.2012.6458631; https://doi.org/10.1109/primeasia.2012.6458632; https://doi.org/10.1109/primeasia.2012.6458633; https://doi.org/10.1109/primeasia.2012.6458634; https://doi.org/10.1109/primeasia.2012.6458635; https://doi.org/10.1109/primeasia.2012.6458636; https://doi.org/10.1109/primeasia.2012.6458637; https://doi.org/10.1109/primeasia.2012.6458638; https://doi.org/10.1109/primeasia.2012.6458639; https://doi.org/10.1109/primeasia.2012.6458640; https://doi.org/10.1109/primeasia.2012.6458641; https://doi.org/10.1109/primeasia.2012.6458642; https://doi.org/10.1109/primeasia.2012.6458643; https://doi.org/10.1109/primeasia.2012.6458644; https://doi.org/10.1109/primeasia.2012.6458645; https://doi.org/10.1109/primeasia.2012.6458646; https://doi.org/10.1109/primeasia.2012.6458647; https://doi.org/10.1109/primeasia.2012.6458648; https://doi.org/10.1109/primeasia.2012.6458649; https://doi.org/10.1109/primeasia.2012.6458650; https://doi.org/10.1109/primeasia.2012.6458651; https://doi.org/10.1109/primeasia.2012.6458652; https://doi.org/10.1109/primeasia.2012.6458653; https://doi.org/10.1109/primeasia.2012.6458654; https://doi.org/10.1109/primeasia.2012.6458655; https://doi.org/10.1109/primeasia.2012.6458656; https://doi.org/10.1109/primeasia.2012.6458657; https://doi.org/10.1109/primeasia.2012.6458658; https://doi.org/10.1109/primeasia.2012.6458659; https://doi.org/10.1109/primeasia.2012.6458660; https://doi.org/10.1109/primeasia.2012.6458661 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-23.
+@session Plenary talk | P. V. Ananda Mohan {P. V. Ananda Mohan Dblpbixchce}
+@keynote Microelectronics-based Implantable Devices for Bio-Medical Applications | Takashi Tokuda {Takashi Tokuda Dblpcbxgbfg}
+@session DSP Building Blocks & VLSI Technology | P. A. Govindacharyulu
+A Reconfigurable Parallel Prefix Ling Adder with modified Enhanced Flagged Binary logic | Soumya Ganguly {Soumya Ganguly Dblpbfixjadc}; Abhishek Mittal {Abhishek Mittal Dblpbfixjagf}; Syed Ershad Ahmed {Syed Ershad Ahmed Dblpgaxjjia}
+Design and error analysis of a scale free CORDIC unit with corrected scale factor | N Prasad; Ayas Kanta Swain {Ayas Kanta Swain Dblpcadxfgff}; K. K. Mahapatra {Kamala Kanta Mahapatra Dblpbbgxeiaj}
+HotSpot minimization using fine-grained DVS architecture at 90 nm technology | Rajdeep Mukherjee {Rajdeep Mukherjee Dblpbcexdiad}; Priyankar Ghosh {Priyankar Ghosh Dblpadxeihe}; Ajit Pal {Ajit Pal Dblpdhxbhdc}
+Leakage power recovery in spare cells by using state dependent leakage tables from library models | B. V. P Vasantha Kumar; N. S. Murthy Sharma; K. Lal Kishore {K. Lal Kishore Dblpjixbifh}; Nitika Goel
+A low power CMOS voltage mode SRAM cell for high speed VLSI design | Prashant Upadhyay {Prashant Upadhyay Dblpbfexbifj}; R. Kar {R. Kar Dblpbjxjffj}; D. Mandal {D. Mandal Dblpdaxiida}; S. P. Ghoshal {S. P. Ghoshal Dblpcbxiida}
+LOBS: Local background subtracter for video surveillance | Kalyan Kumar Hati; Pankaj Kumar Sa {Pankaj Kumar Sa Dblpfdxcefc}; Banshidhar Majhi {Banshidhar Majhi Dblpajxbfga}
+@session Keynote Session: Women in Engineering | Kaleem Fatima
+@keynote Microelectronics and Opportunities for Women Engineers | Y. V. S. Lakshmi
+@session Women in Engineering | N. Vasantha
+Near lossless image compression system | A. S. Mamatha; Vipula Singh
+Studies on the dependence of breakdown voltages LDMOS devices on their structure and doping profiles of LDD regions | S. Roji Marjorie; P. A. Govindacharyulu; K. Lal Kishore {K. Lal Kishore Dblpjixbifh}
+Design of highly efficient charge pump for energy harvesting RFID applications | Shaik Shabana; Chandra Thej; Hari Sankar; Rajesh Pandava; Ashudeb Dutta {Ashudeb Dutta Dblpeexbigj}; S. G. Singh {S. G. Singh Dblphbxhjgb}
+Design and analysis of five port router for network on chip | S Swapna; Ayas Kanta Swain {Ayas Kanta Swain Dblpcadxfgff}; Kamala Kanta Mahapatra {Kamala Kanta Mahapatra Dblpbbgxeiaj}
+@session Power Electronics I | U. M. Rao
+A fast hysteretic buck DC-DC converter with start-up overshoot suppression technique | Kun-Chun Chang {Kun-Chun Chang Dblpiexidcg}; Chin-Long Wey {Chin-Long Wey Dblpehxfhj}
+Bidirectional flyback DC-DC converter for hybrid electric vehicle: Utility, working and PSPICE computer model | Mohd. Kashif
+A voltage-mode hysteretic boost DC-DC converter with dual control modes | Chung-Hsien Hsu {Chung-Hsien Hsu Dblpfdxbeci}; Tai-Wei Chang {Tai-Wei Chang Dblpbfbxifca}; Chin-Long Wey {Chin-Long Wey Dblpehxfhj}
+Comparison of three popular control strategies used in shunt active power filters | Anant Naik; Uday Kumar Yaragatti
+@session Digital Design | S. K. Sahoo {S. K. Sahoo Dblpdexhgif}
+Variable input delay CMOS logic for dynamic IR drop reduction | B. V. P. Vasantha Kumar; N. S. Murthy Sharma; K. Lal Kishore {K. Lal Kishore Dblpjixbifh}; A. Rajakumari
+Design of encoder for ternary logic circuits | P Viswa Saidutt; V Srinivas; P Sai Phaneendra {P Sai Phaneendra Dblpgcxjjhi}; N Moorthy Muthukrishnan {N Moorthy Muthukrishnan Dblpgaxibba}
+@session Power Electronics II | Banakara Basavaraja
+Harmonic load impedance modelling of Television set using Kalman filtering algorithm and experimental verification | Sunil Kumar Gunda; T. Ravi Kumar; D. V. S. S. Siva Sarma
+Control of Buck converter by Polynomial, PID and PD controllers | E R C S MadhuKiran; Partha Saradhi Thota; Bitra Sridhar; Kanupuru Dileesh
+@session Keynote Session I | Y. Yoganandam
+@keynote Roll out of 3G, 4G and LTE - Progress and Challenges | T. H. Chowdary
+@session VLSI Signal Processing (Image and Video) | Kaleem Fatima
+An efficient, adaptive unsharp masking based interpolation for video intra frame up-sampling | Aditya Acharya; Sukadev Meher {Sukadev Meher Dblpijxdifi}
+VLSI architecture for MQ coder in JPEG2000 | G. Ramulu; S. Sharath Chandra; A T Rajesh Kumar; A Sarveswara Rao; M. Madana Gopal
+Pass-parallel VLSI architecture of BPC for embedded block coder in JPEG2000 | Ramulu Gavvala; M. Madana Gopal; S. Sharath Chandra; S. Srinivasa Rao
+Analysis of propagation delay in mixed carbon nanotube bundle as global VLSI interconnects | Pankaj Kumar Das {Pankaj Kumar Das Dblpbecxbfci}; Manoj Kumar Majumder {Manoj Kumar Majumder Dblpggxbbcec}; B. K. Kaushik {B. K. Kaushik Dblpjdxhec}; S. Dasgupta
+@session Keynote Session II | N. Moorthy Muthukrishnan {N Moorthy Muthukrishnan Dblpgaxibba}
+@keynote MEMS Technology Development at SITAR | A. Linga Moorthy
+@session Analog Mixed Signal VLSI Design | P. V. Ananda Mohan {P. V. Ananda Mohan Dblpbixchce}; Ramesh Vaddi {Ramesh Vaddi Dblpdaxichb}
+Optimized delay and power performances in multilayer graphene nanoribbon interconnects | K. Narasimha Reddy; Manoj Kumar Majumder {Manoj Kumar Majumder Dblpggxbbcec}; B. K. Kaushik {B. K. Kaushik Dblpjdxhec}; B. Anand; Pankaj Kumar Das {Pankaj Kumar Das Dblpbecxbfci}
+Design of an ultra-low powered DC-DC buck converter for wireless sensor networks | Soumik Sarkar {Soumik Sarkar Dblpddxhafd}; Ashis Maity {Ashis Maity Dblphgxcgjf}; Amit Patra {Amit Patra Dblpcdaxjaad}
+Enhanced bias-flip rectifier with ultra-low power control for piezo electric energy harvester in the microwatt application scenario | Ramesh Vaddi {Ramesh Vaddi Dblpdaxichb}; S. Dasgupta {S. Dasgupta Dblpjexfdh}
+Analog VLSI design of neural network architecture for implementation of forward only computation | Adoni Arun; Harshvardhan Srivastava; Subha Mada; M. B. Srinivas {M. B. Srinivas Dblpdixfdcg}
+A low power CMOS current mode bandgap reference circuit with low temperature coefficient of output voltage | Mahesh Kumar Adimulam {Mahesh Kumar Adimulam Dblphbxchad}; Krishna Kumar Movva {Krishna Kumar Movva Dblpbgxibba}
+@session Keynote Session: Microelectronics Education | M. B. Srinivas {M. B. Srinivas Dblpdixfdcg}
+@keynote VLSI Education: Govt. of India Initiatives | Debashish Dutta
+@session VLSI Routing | K. Subbarangiah
+Crosstalk noise estimation for generic RLC trees with capacitive coupling | V. Maheshwari; K. Khare; R. Kar {R. Kar Dblpbjxjffj}; D. Mandal {D. Mandal Dblpdaxiida}; A. K. Bhattacharjee
+L2STAR: A Star Type level-2 2D Mesh architecture for NoC | Prasun Ghosal {Prasun Ghosal Dblpiixfeae}; Tuhin Subhra Das {Tuhin Subhra Das Dblpbbgxegjj}
+Hexagonal minimum Steiner tree construction for Y architecture: A case of non-Manhattan routing | Prasun Ghosal {Prasun Ghosal Dblpiixfeae}; Arunava Biswas {Arunava Biswas Dblpbdhxffgh}
+High-speed architecture for Advanced Encryption Standard Algorithm | Rashmi Ramesh Rachh {Rashmi Ramesh Rachh Dblpbgcxegai}; P. V. AnandaMohan; B. S. Anami {B. S. Anami Dblpafxcfcd}
+@session Nanotechnology | N. Moorthy Muthukrishnan {N Moorthy Muthukrishnan Dblpgaxibba}
+Universal reversible logic gate design for low power computation at nano-scale | Maumita Maity; Prasun Ghosal {Prasun Ghosal Dblpiixfeae}; Bishwarup Das
+A high-speed reversible low-power Error Tolerant Adder | M. A. Raheem; Harsh Gupta; Kaleem Fatima; Osman Adil
+Available transfer capability enhancement by using Particle Swarm Optimization algorithm based FACTS allocation | S Venkata Padmavathi; SaratKumar Sahu; A Jayalakshmi
+@session Posters, December 6 | M. Geetha Kumari
+Optimization of optical and electrical behaviour of quantum well based GaN-InGaN blue LED | Sourav Ghosh; Umesh Prasad Gomes; D. Biswas
+Low power low jitter phase locked loop for high speed clock generation | Gauri Shankar Singh; Devesh Singh {Devesh Singh Dblpbhixabid}; S. Moorthi
+Experimental verification of FPGA controller based Series Active Filter | K. Venkatraman; T. R. Aasish; M. P. Selvan {M. P. Selvan Dblpbggxijhh}; S. Moorthi
+Delay model for VLSI RLCG global interconnects line | V. Maheshwari; Amar Baboo; Brajesh Kumar; R. Kar {R. Kar Dblpbjxjffj}; D. Mandal {D. Mandal Dblpdaxiida}; A. K. Bhattacharjee
+Asynchronous 8-bit pipelined ADC for self-triggered sensor based applications | Sivaram Prasad Kopparthy; Ishit Makwana; Anu Gupta {Anu Gupta Dblpjfxfcdh}
+Vertical interconnect modeling between GCPWs in LTCC technology | Ch L N Pavan; K C James Raju
+@session Posters, December 7 | Subha Mada
+Efficient channel estimation technique for LTE air interface | Manda Rajarao; R V Raja Kumar; Divya Madhuri; Madhavi Latha
+A high speed and area efficient Booth recoded Wallace tree multiplier for fast arithmetic circuits | M Jagadeshwar Rao; Sanjay Dubey {Sanjay Dubey Dblpbhhxggbc}
+A robust approach for qualitative compression in JPEG 2000 standard | Shaik. Mahaboob Basha; B. C. Jinaga {B. C. Jinaga Dblpicxbdeb}
+A technique to increase noise-tolerance in dynamic digital circuits | Preetisudha Meher {Preetisudha Meher Dblpbjdxjcie}; Kamala Kanta Mahapatra {Kamala Kanta Mahapatra Dblpbbgxeiaj}
+Bist controller with efficient decoder and adder for high speed embedded memory applications | M. Parvathi; N. Vasantha; K. Satya Prasad {K. Satya Prasad Dblpjjxfdjj}
