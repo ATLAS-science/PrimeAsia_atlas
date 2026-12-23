@@ -1,0 +1,519 @@
+edition,year,kind,title,people,session,track,programme
+1,2009,paper,A suboptimal solution to joint source and relay power allocation of MIMO relay systems,Chunguo Li; Luxi Yang; Wei-Ping Zhu; Zhenya He,,,primeasia2009.txt
+1,2009,paper,Multi-lattice-reduction aided vector precoding for multi-user MIMO downlink system,Qiming Shi; Lingge Jiang; Chen He,,,primeasia2009.txt
+1,2009,paper,An efficient threshold setting algorithm for digital ultra wideband communication systems,Muhammad Cassim Munshi; Yong Lian,,,primeasia2009.txt
+1,2009,paper,"A 1-volt, 2.5-mW, 2.4-GHz frequency synthesizer in 0.35-&#x00B5;m CMOS technology",Jun Tan; Yong Lian,,,primeasia2009.txt
+1,2009,paper,A 1.1mW 87dB dynamic range audio &#x0394;&#x03A3; modulator in 0.18&#x00B5;m CMOS,Liyuan Liu; Liangdong Chen; Dongmei Li; Zhihua Wang; Shaojun Wei,,,primeasia2009.txt
+1,2009,paper,Low flicker noise and high linearity passive mixer in 0.18&#x00B5;m CMOS for direct conversion receiver,Zhaolin Pan; Peichen Jiang; Li Zhang; Cui Mao,,,primeasia2009.txt
+1,2009,paper,A high IIP2 direct down-conversion active mixer calibrated by RLS adaptive filter,Li Zhang; Peichen Jiang; Xu Wang; Cui Mao,,,primeasia2009.txt
+1,2009,paper,Design and analysis of an ultrawide-band distributed drain-pumped mixer using 0.18&#x00B5;m CMOS technology,Boyu Nie; Jinfang Zhou; Kangsheng Chen,,,primeasia2009.txt
+1,2009,paper,A 2.5GHz BiCMOS low noise and high-gain differential LNA for WLAN receiver,Hua-Bin Zhang; Heijim Wu; Min Cai; Hong-Lin Chen,,,primeasia2009.txt
+1,2009,paper,A CMOS low-noise amplifier for spectral sensing in cognitive radios,Xiaolong Ma; Guican Chen; Yan Feng,,,primeasia2009.txt
+1,2009,paper,A fully integrated VCO in 0.18-&#x00B5;m CMOS technology for a Bluetooth transceiver,Ji-hai Duan; Chao Qin,,,primeasia2009.txt
+1,2009,paper,Underwater acoustic MIMO communication based on active time reversal,Lifeng Cai; Xiang Pan; Wen Xu; Jianlong Li; Xianyi Gong,,,primeasia2009.txt
+1,2009,paper,Cooperative schemes for two-way relaying protocol,Chunguo Li; Luxi Yang; Wei-Ping Zhu; Zhenya He,,,primeasia2009.txt
+1,2009,paper,Ant-based trusted routing algorithm for wireless mesh networks,Dajun Chen; Chao Wang; Qiang Lin,,,primeasia2009.txt
+1,2009,paper,The approach seeking weak coverage zone in wireless sensor networks,Ning-Ning Qin; Bao-Guo Xu,,,primeasia2009.txt
+1,2009,paper,A novel coordinated multi-point Joint Processing algorithm,Desheng Wang; Fan Jin; Guangxi Zhu; Yinzhuang Liu,,,primeasia2009.txt
+1,2009,paper,Optimal transformation of non-tree topologies for timing analysis,Zhi-Wei Chen; Jin-Tai Yan,,,primeasia2009.txt
+1,2009,paper,A modified MOSFET small-signal model based on affine arithmetic concepts,Balavelan Thanigaivelan; Adam Postula; Tara Julia Hamilton,,,primeasia2009.txt
+1,2009,paper,A very high Q-factor inductor using MEMS technology,N. Khalid; J. Singh; H. P. Le; J. Devlin; Z. Sauli,,,primeasia2009.txt
+1,2009,paper,Optimal and robust design of a MEMS gyroscope based on sensitivity analysis and worst-case tolerance,Hao Zhou; Wei Su; Hai-Lin Tang,,,primeasia2009.txt
+1,2009,paper,Digital control and performance test of a symmetrical doubly decoupled micro-machined gyroscope,Dachuan Liu; Niannian Lu; Jian Cui; Longtao Lin; Xiaozhu Chi; Zhenchuan Yang; Guizhen Yan,,,primeasia2009.txt
+1,2009,paper,A multi-frequency wireless passive pressure sensor for TPMS applications,Xiaomu Wang; Changjian Zhou; Zhaohua Zhang; Tianling Ren; Litian Liu,,,primeasia2009.txt
+1,2009,paper,A 60GHz voltage-controlled oscillator with a 3.6GHz tuning range in 180nm CMOS technology,Yayue Dai; Jinfang Zhou; Boyu Nie; Kangsheng Chen,,,primeasia2009.txt
+1,2009,paper,A low-power reconfigurable mixer for MB-OFDM UWB receivers,Yang Gao; Fengyi Huang; Lianhong Wu; Jia Cheng,,,primeasia2009.txt
+1,2009,paper,Pattern bandwidth improving of printed notched-monopole antenna,Weiwen Li; Lishao Cai; Baiqiang You; Changbin Huang,,,primeasia2009.txt
+1,2009,paper,Design and implementation of a GNSS signal collection system using direct RF sampling,Hongquan Liu; Yanhong Kou,,,primeasia2009.txt
+1,2009,paper,A 1.65 mW direct-conversion receiver for UHF RFID readers,Chun Zhang; Wenqiang Zhang; Ziqiang Wang; Jingchao Wang,,,primeasia2009.txt
+1,2009,paper,Cascaded intrusion detection using an improved clustering method,Zhen Bao; Di He,,,primeasia2009.txt
+1,2009,paper,Comparator-based successive folding ADC,U-Fat Chio; Hou-Lon Choi; Chi-Hang Chan; Si-Seng Wong; Sai-Weng Sin; Seng-Pan U; Rui Paulo Martins,,,primeasia2009.txt
+1,2009,paper,Design of a Chebyshev low pass filter with automatic frequency calibration,Chaojie Fan; Yuxiao Lu; Cui Mao,,,primeasia2009.txt
+1,2009,paper,Design of a Gm-C low pass filter with low cutoff frequency,Haidong Liu; Xiaohong Peng; Wuchen Wu,,,primeasia2009.txt
+1,2009,paper,A low-power variable-length FFT processor base on Radix-2<sup>4</sup> algorithm,Qingwang Lu; Xin'an Wang; JiuChong Niu,,,primeasia2009.txt
+1,2009,paper,A network monitor based dynamic routing scheme for Network on Chip,Fen Ge; Ning Wu; Yupeng Wan,,,primeasia2009.txt
+1,2009,paper,High figure-of-merit vertical double diffused MOSFET with the charge trenches on partial SOI,H. Ye; Wei Su; Bohao Zhang; Z. J. Li; M. Qiao,,,primeasia2009.txt
+1,2009,paper,Digital implement of selective harmonic elimination based on digital signal processor,Xiao Fu; Xiaojie Wu; Bingjie Zhao; Peng Dai,,,primeasia2009.txt
+1,2009,paper,Backstepping and sliding mode cascaded compound control for AC position servo system,Ya-jun Guo; Da-wei Ma; Gui-gao Le,,,primeasia2009.txt
+1,2009,paper,Advanced electronic cooling technologies,Yanjin Wang; Qinghai Luo; Xiaoming Chen,,,primeasia2009.txt
+1,2009,paper,A method of error correction for digital class D power amplifier,Zeqi Yu; Hui Feng,,,primeasia2009.txt
+1,2009,paper,An improved MFE scheme resistant against SOLE attacks,Jiasen Huang; Baodian Wei; Huayin Ou,,,primeasia2009.txt
+1,2009,paper,"A low-power, high-sensitivity injection-locked oscillator for 60 GHz WPAN applications",Xia Li; Peter Baltus; Paul van Zeijl; Dusan Milosevic; Arthur van Roermund,,,primeasia2009.txt
+1,2009,paper,An active-balun LNA with forestage-poststage gain controls for VHF/UHF mobile-TV tuners,Keng-Wai Lo; Pui-In Mak; Rui Paulo Martins,,,primeasia2009.txt
+1,2009,paper,A 1.5mA 470MHz CMOS variable gain amplifier for wideband communication,Le Ye; Huailin Liao; Chen Li; Junhua Liu; Ru Huang,,,primeasia2009.txt
+1,2009,paper,Research of weak signal acquisition algorithms for high sensitivity GPS receivers,Lingjuan Wu; Weijun Lu; Dunshan Yu,,,primeasia2009.txt
+1,2009,paper,A 1.2V 10bit 83MSps pipeline ADC in 130nm CMOS,Hao Meng; Jia Sun; Ari Paasio,,,primeasia2009.txt
+1,2009,paper,Globally coupled parametrically forced logistic maps,Hironori Kumeno; Yoshifumi Nishio,,,primeasia2009.txt
+1,2009,paper,A novel robust audio watermark algorithm based on stochastic resonance,Li Zhang; Di He,,,primeasia2009.txt
+1,2009,paper,Novel multiple-model probability hypothesis density filter for multiple maneuvering targets tracking,Shaohua Hong; Zhiguo Shi; Kangsheng Chen,,,primeasia2009.txt
+1,2009,paper,Periodicity ratio extraction for mixed excitation model of vocoder-based speech synthesis,Weixun Gao; Qiying Cao,,,primeasia2009.txt
+1,2009,paper,Development of Chinese whispered database for speaker verification,Chenghui Gong; Heming Zhao; Yanlei Wang; Min Wang; Zongyue Yan,,,primeasia2009.txt
+1,2009,paper,Difference histogram analysis of several reversible data hiding schemes,Hong Zhao; Hongxia Wang; Muhammad Khurram Khan,,,primeasia2009.txt
+1,2009,paper,Grid-based probability density matrix for multi-sensor data fusion,Zhichao Zhao; Xuesong Wang; Shunping Xiao; Dahai Dai,,,primeasia2009.txt
+1,2009,paper,A low-power misprediction recovery mechanism,Jiongyao Ye; Takahiro Watanabe,,,primeasia2009.txt
+1,2009,paper,Zero skew clock synthesis in VLSI design,Guirong Wu; Song Jia; Yuan Wang; Ganggang Zhang,,,primeasia2009.txt
+1,2009,paper,A configurable SoC platform design based on LEON microprocessor and Linux operation system,Ming He; Limin Dong; Wuchen Wu; Lu Kong; Chao Zhu; Zhonghua Zhou,,,primeasia2009.txt
+1,2009,paper,FPGA implementation of a modified hard decision decoding for 2-D TPC,Zhong Zhi; Mingguang Shan; Zhang Weiwei; Bowen Yang; Bengong Hao; Guanghui Ren,,,primeasia2009.txt
+1,2009,paper,Optimal RF IC design based on Fuzzy Genetic Algorithm,Xiaomu Wang; Changjian Zhou; Zhaohua Zhang; Tianling Ren; Litian Liu,,,primeasia2009.txt
+1,2009,paper,An efficient and robust zero-watermarking scheme for audio based on DWT and DCT,Hua-liang Dai; Di He,,,primeasia2009.txt
+1,2009,paper,Implementation of H.264 algorithm on reconfigurable processor ReMAP,Peng Dai; Xin'an Wang; Xing Zhang,,,primeasia2009.txt
+1,2009,paper,A general steganalysis method based on rough set theory,Rongling Lang; Hui Lu,,,primeasia2009.txt
+1,2009,paper,A CANNY algorithm for uneven lighting image based on minimum intra-class variance and nonlinear visual perception characteristic,Zhou Lei; Xu Zhao; Hua Gang; Dongmei Xu; Xiaoyu Zhao,,,primeasia2009.txt
+1,2009,paper,Section-based object tracking,Yan Sun; Xi Chen; Caihui Li; Qiyong Lu,,,primeasia2009.txt
+1,2009,paper,Mean shift tracking with Kernel Co-Occurrence Matrices,Jianjun Chen; Suofei Zhang; Zhenyang Wu; Guocheng An,,,primeasia2009.txt
+1,2009,paper,A wideband CMOS LC VCO with low tuning sensitivity for CMMB applications,Peng Qin; Jing Jin; Cui Mao,,,primeasia2009.txt
+1,2009,paper,Design and implementation of peak search in WCDMA,Zhaoxia Li; Min Cai,,,primeasia2009.txt
+1,2009,paper,A fully integrated single-user digital receiver in 0.18-&#x00B5;m cmos technology for TH-UWB communications,Ji-hai Duan; Lei Pan; Chao Qin,,,primeasia2009.txt
+1,2009,paper,Effect of antenna on propagation characteristics of electromagnetic waves in tunnel environments,Yu Huo; Zhao Xu; Hong-dang Zheng; Xing Zhou,,,primeasia2009.txt
+1,2009,paper,Compact hairpin-line filter using MgB2 superconducting films,Lei Tao; Zheng-ping Zhang,,,primeasia2009.txt
+1,2009,paper,"A sub-0.6V,34.8nW,4.6ppm/°C CMOS voltage reference using subthreshold and body effect techniques",Zihua Qu; Meng Zhang; Jianhui Wu; Yongjia Li,,,primeasia2009.txt
+1,2009,paper,A class of H<inf>&#x221E;</inf> filter design for continue-time systems with time-varying delay,Jinliang Liu; Xufang Xie; Dong Yue,,,primeasia2009.txt
+1,2009,paper,Improving the spectrum sensing performance in cognitive radio networks using the stochastic resonance approach,Di He,,,primeasia2009.txt
+1,2009,paper,Scenery video type classification based on SVM,Zhi Min,,,primeasia2009.txt
+1,2009,paper,A novel method of straight-line extraction based on wallis filtering for the close-range building,Chang Li; Hongmin Wu; Min Hu; Yong Zhou,,,primeasia2009.txt
+1,2009,paper,Contrast research on interpolation and subpixel imaging in CCD geometric superresolution reconstruction,Zheng-ping Xu; Wen-qi Ge; Shou-wang Yang; Yong-sen Xu; Lin-pei Zhai,,,primeasia2009.txt
+1,2009,paper,A full-swing charge pump with zero phase offset,Shiying Han; Jing Jin; Cui Mao,,,primeasia2009.txt
+1,2009,paper,Aerial video image object detection and tracing based on motion vector compensation and statistic analysis,Zhe Jiang; Wen-rui Ding; Hongguang Li,,,primeasia2009.txt
+1,2009,paper,Adaptive current buffer fullness ratio-based intra-frame rate control for H.264/AVC,Dandan Zhao; Yujie Zhou; Dayong Wang; Junfa Mao,,,primeasia2009.txt
+1,2009,paper,System level design of a LED lighting driver based on switching power supply,Jiuyun Zheng; Zhigang Han; Shengqian Luo,,,primeasia2009.txt
+1,2009,paper,Fast motion estimation mode decision algorithm for H.264/AVC video coding standard,C. J. Duanmu; Xing Chen,,,primeasia2009.txt
+1,2009,paper,A compact hardware accelerator structure for realizing fast IMDCT computation,Hui Li; Ping Li; Yiwen Wang,,,primeasia2009.txt
+1,2009,paper,A low-noise differential CMOS VCO design in Zero-IF dual-bands 802.11 a/b/g WLAN application,Lei Chen; Tian Liang; Zongsheng Lai,,,primeasia2009.txt
+1,2009,paper,Design of laser warning receiver based on DSP,Lin Fu; Zhi Gang Hong,,,primeasia2009.txt
+1,2009,paper,An 88dB 48 KHz full feed-forward sigma-delta modulator,CongYi Zhu; Yaohui Zhang; WenLong Ma; Hailin XiaoP; Hongbing Liu; Jing He,,,primeasia2009.txt
+1,2009,paper,A certificated-based binding update mechanism for proxy mobile ipv6 protocol,Ling Tie; Di He,,,primeasia2009.txt
+1,2009,paper,Design of three important peripheral circuits of SRAM based on 9T cell,Huizhuo Zhao; Bingshi Xu,,,primeasia2009.txt
+1,2009,paper,A review of adaptive pre-distortion techniques of HPA,Yuanming Ding; Dapeng Jiang; Jiakai Wang,,,primeasia2009.txt
+1,2009,paper,Pixel readout circuit with novel background suppression techinque for LWIR applications,L. Xie; X. J. Xia; Y. F. Zhou; W. F. Sun,,,primeasia2009.txt
+1,2009,paper,Design of audio demultiplexing intellectual property module based on SDI,Yu-hong Zhao; Lei Zeng; Ji-da Xing,,,primeasia2009.txt
+1,2009,paper,FPGA-based audio signal processing module design in KVM system,Chao Zhu; Wuchen Wu; Ligang Hou; Jinhui Wang,,,primeasia2009.txt
+1,2009,paper,A high linearity SiGe BiCMOS power amplifier for 2.4GHz wireless communications,Liang Tian; Jin Zhou; Aibo Huang; Ying Ruan; Lei Chen; Zongsheng Lai,,,primeasia2009.txt
+1,2009,paper,A new 2-D parity checking architecture for radiation-hardened by design SRAM,Quan-Lin Rao; Chun He,,,primeasia2009.txt
+1,2009,paper,A simple subthreshold CMOS voltage reference with curvature compensation,Yongjia Li; Xiaojuan Xia; Jiawei Guan; Zihua Qu; Ruoyu Li,,,primeasia2009.txt
+1,2009,paper,IIGA based algorithm for cooperative jamming resource allocation,Xiao-feng Zhai; Zhuang Yi,,,primeasia2009.txt
+1,2009,paper,A 2.4 Hz-to-10 kHz-tunable biopotential filter using a novel capacitor multiplier,Chang-Hao Chen; Pui-In Mak; Tan-Tan Zhang; Mang-I Vai; Peng-Un Mak; Sio-Hang Pun; Feng Wan; Rui Paulo Martins,,,primeasia2009.txt
+1,2009,paper,The application of improving space-time DS evidence theory in distinguishing vehicle,Yun Lin; Lipeng Gao; Yibing Li; Xicai Si,,,primeasia2009.txt
+1,2009,paper,Probabilistic data association algorithm based on entropy weight and gray correlation analysis,Yun Lin; Xicai Si; Lipeng Gao; Liguo Wang,,,primeasia2009.txt
+1,2009,paper,Signal acquisition and tracking for software GPS receivers,Lingjuan Wu; Yingying Cui; Dunshan Yu,,,primeasia2009.txt
+1,2009,paper,Power dissipation in NoC repeaters under random dopant fluctuations,Faiz-ul Hassan; Fernando Rodriguez; Wim Vanderbauwhede,,,primeasia2009.txt
+1,2009,paper,The electrical control system of a programmable LED ring lamp and it's application on vision measuring field,Huadong Zou; Liangrong Zhu; Ming Tan,,,primeasia2009.txt
+1,2009,paper,Research of an interleaved boost converter with four interleaved boost convert cells,Chunliu Chen; Chenghua Wang; Feng Hong,,,primeasia2009.txt
+1,2009,paper,A SoPC design based on LEON3 SoC platform,Zhonghua Zhou; Wuchen Wu; Ming He; Ligang Hou,,,primeasia2009.txt
+1,2009,paper,High dependable implementation of Neural Networks with networks on chip architecture and a backtracking routing algorithm,Yiping Dong; Kento Kumai; Zhen Lin; Yinghe Li; Takahiro Watanabe,,,primeasia2009.txt
+1,2009,paper,Design of a high-speed low-power multiport register file,Shenglong Li; Zhaolin Li; Fang Wang,,,primeasia2009.txt
+1,2009,paper,SAT solver based on advanced forward reasoning,Xiaowei Wang; Geheng Chen,,,primeasia2009.txt
+1,2009,paper,A 10ppm/&#x00B0;C 1.8V piecewise curvature-corrected bandgap reference in 0.5&#x00B5;m CMOS,Jing-hu Li; Xing-bao Zhang; Ming-yan Yu; Liang Han,,,primeasia2009.txt
+1,2009,paper,Investigation of DSM challenges in Iran with review of the international experiences,Mostafa Asadi; M. Hasan Moradi,,,primeasia2009.txt
+1,2009,paper,Configurable secure ECC hardware module for resource constrained device,Qian Xu; Yujie Zhou; Junfa Mao,,,primeasia2009.txt
+1,2009,paper,Optimization techniques of on-chip memory system based on UltraSPARC architecture,Anwen Huang; Jun Gao; Chaochao Feng; Minxuan Zhang,,,primeasia2009.txt
+1,2009,paper,GDNMOS design for ESD protection in submicron CMOS VLSI,Zhiguo Li; Yue Suge; Sun Yongshu,,,primeasia2009.txt
+1,2009,paper,Polysilicon electrostatic comb MEMS actuator design and analysis,Fengli Liu; Yongping Hao,,,primeasia2009.txt
+1,2009,paper,Design of software for UAV Ground Control System based on VC++,Xiao-yan Shen; Wen-rui Ding; Zhi-mian Wei; Xin-jun Li,,,primeasia2009.txt
+1,2009,paper,A novel power estimation framework for SRAM-based FPGAs,Shuo Wang; Lei Chen; Zhiping Wen; Peng Chu; Lei Wang,,,primeasia2009.txt
+1,2009,paper,"Optimization of Power/Ground network considering area, performance and power consumption",Takahiro Watanabe; Yuehui Shi; Donghua Wu; Zhiguo Bao,,,primeasia2009.txt
+1,2009,paper,A 6.93 µW wake-up circuit for active RFID Tags,Wenqiang Zhang; Ziqiang Wang; Chun Zhang,,,primeasia2009.txt
+1,2009,paper,Leakage dissipation reduction of single-phase power-gating adiabatic sequential circuits using MTCMOS,Jianping Hu; Jinghong Fu,,,primeasia2009.txt
+1,2009,paper,Symbolic moment computation with application to statistical timing analysis,Biancun Xie,,,primeasia2009.txt
+1,2009,paper,A numerical approximation and optimum method of the textile enterprise production monitoring &#x00026; control system based on Multi-Agent,Jingfeng Shao; Qian Li; Songtao Liu; Yonggang Li,,,primeasia2009.txt
+1,2009,paper,Research and design of level converter circuit for I/O ports,Yi-zhong Yang; Guang-jun Xie; Xuan Zhao,,,primeasia2009.txt
+1,2009,paper,A fast hardware implementation of multiplicative inversion in GF(2<sup>m</sup>),Qiucheng Deng; Xuefei Bai; Li Guo; Yao Wang,,,primeasia2009.txt
+1,2009,paper,Design of a configurable fixed-point multiplier for digital signal processor,Xinyue Zhang; Zhaolin Li; Qingwei Zheng,,,primeasia2009.txt
+1,2009,paper,Direct non-line-of-sight bias estimation for positioning in digital broadcasting system,Wei Ke; Lenan Wu,,,primeasia2009.txt
+2,2010,paper,An improved neutral-point-potential balance control strategy for three-level PWM rectifier,Zhu Rong-wu; Wu Xiao-jie; Jiang Xiao-yan; Dai Peng,,,primeasia2010.txt
+2,2010,paper,FPGA based embedded implement of space vector pulse width modulation,Hongshun Zhu; Peng Dai; Xiao Fu; Weilin Zong,,,primeasia2010.txt
+2,2010,paper,Design and implementation of a novel programmable power monitor chip,Binjie Ge; Xin'an Wang; Xing Zhang; Xiaoxing Feng; Qingqin Wang,,,primeasia2010.txt
+2,2010,paper,Design of wireless power supply microsystem for capsule endoscope,Shun Yao; Lei Wang; Jinyong Zhang; Xiaofeng Gu,,,primeasia2010.txt
+2,2010,paper,A high quality CMOS power regulator for a wireless endoscope,Qiyuan Ding; Liang Feng; Jianguang Chen; Yuhua Cheng,,,primeasia2010.txt
+2,2010,paper,Switching activity estimation of CIC filter integrators,Muhammad Abbas; Oscar Gustafsson,,,primeasia2010.txt
+2,2010,paper,Design and implementation of an optimized FIR filter for IF GPS signal simulator,Lingjuan Wu; Yingying Cui; Jie Huang; Dunshan Yu,,,primeasia2010.txt
+2,2010,paper,Design of dual-supply dual-ground voltages domino circuits,Li Xin-xin; Wang Jin-hui; Peng Xiao-hong,,,primeasia2010.txt
+2,2010,paper,An energy recovery D flip-flop for low power semi-custom ASIC design,Junsheng Lv; Hainan Liu; Mao Ye; Yumei Zhou,,,primeasia2010.txt
+2,2010,paper,Implementation of telephone remote control system based on FPGA,Li Xue-mei; Wu Wu-chen; Hou Li-gang; Lu Zhao-chun,,,primeasia2010.txt
+2,2010,paper,Swarm Intelligence based circuit partitioning,Sandeep S. Gill; Rajeevan Chandel; Ashwani Chandel,,,primeasia2010.txt
+2,2010,paper,A loop-centric profiling method for embedded applications,Chao Cao; Naifeng Jing; Weifeng He; Yuzhuo Fu,,,primeasia2010.txt
+2,2010,paper,An efficient VLSI circuit extraction algorithm for transistor-level to gate-level abstraction,Ye Ren; Yiqiong Shi; Bah-Hwee Gwee; Chan Wai Ting,,,primeasia2010.txt
+2,2010,paper,Design of PIONEER: A case study using NoGap,Per Karlstrom; Wenbiao Zhou; Ching-han Wang; Dake Liu,,,primeasia2010.txt
+2,2010,paper,Cycle accurate simulator generator for NoGap,Per Karlstrom; Faisal Akhlaq; Sumathi Loganathan; Wenbiao Zhou; Dake Liu,,,primeasia2010.txt
+2,2010,paper,Performance modeling of high speed VLSI interconnects,J V R Ravindra; M. B. Srinivas,,,primeasia2010.txt
+2,2010,paper,A novel design of dual ladder resistor D/A converter,Liu Huigang; Geng Weidong; Liu Yanyan,,,primeasia2010.txt
+2,2010,paper,Cascade 2&#x2013;2 sigma-delta modulators for wideband high-resolution applications,Hongyi Li; Yuan Wang; Song Jia; Xing Zhang,,,primeasia2010.txt
+2,2010,paper,A 1-V 42.6-&#x03BC;W 1.5-bit continuous-time Delta-Sigma modulator for audio applications,Jinghua Zhang; Libin Yao; Bo Shi; Yong Lian,,,primeasia2010.txt
+2,2010,paper,Adaptive calibration of gain and offset errors for time-interleaved ADCs,Gao-Xue Xu; Bo Yan; Qiang Li; Guang-Jun Li,,,primeasia2010.txt
+2,2010,paper,Towards realizing variable resolution analog to digital converters,A Mahesh Kumar; Sreehari Veeramachaneni; M. B. Srinivas,,,primeasia2010.txt
+2,2010,paper,A 14-bit 300MHz pipelined DEM DAC with enhanced dynamic linearity,Zhao Junlei; Wang Yuan; Zhao Zhihui; Jia Song,,,primeasia2010.txt
+2,2010,paper,Research on the motion estimation with a novel octagon cross diamond search algorithm,Xuzhi Wang; Wanggen Wan; Jinyuan Zhang; Yanru Ma,,,primeasia2010.txt
+2,2010,paper,Speeding up motion estimation algorithms on CUDA technology,Ronghui Cheng; Eryan Yang; Ting Liu,,,primeasia2010.txt
+2,2010,paper,An efficient motion estimation algorithm for frame rate conversion,Jingjing Zhao; Eryan Yang; Daojin Liu,,,primeasia2010.txt
+2,2010,paper,Blur detection for surveillance video based on heavy-tailed distribution,Zhu Yun-fang,,,primeasia2010.txt
+2,2010,paper,Attention computation model for coal-mine surveillance video based on non-uniform sampling in spatial domain and time domain,Gang Hua; Lei Zhou; Zhao Xu; Dongmei Xu,,,primeasia2010.txt
+2,2010,paper,A novel method for infrared small targets detection,Lin Yun; Ruolin Zhou,,,primeasia2010.txt
+2,2010,paper,A digital background nonlinearity calibration algorithm for pipelined ADCs,Yuan Fei; Sai-Weng Sin; U Seng-Pan; Rui Paulo Martins,,,primeasia2010.txt
+2,2010,paper,A digital nonlinearity correction technique for pipelined ADC's,Weiwen Tang; Qiang Li; Guang-Jun Li,,,primeasia2010.txt
+2,2010,paper,"Modeling of digital background calibration with signal-dependent dithering for a 14-bit, 100-MS/s pipelined ADC",Kexu Sun; Xuan Wang; Lenian He,,,primeasia2010.txt
+2,2010,paper,An LMS-based adaptive digital calibration algorithm for CMOS pipelined analog-to-digital converters,Yanyan Hou; Qiang Li; Shuisheng Lin; Guang-Jun Li,,,primeasia2010.txt
+2,2010,paper,Design and implementation of a 12-bit 40MS/s pipeline ADC,Lan Dai; Hui-Zhen Jin; Wen-Kai Liu,,,primeasia2010.txt
+2,2010,paper,A novel input/output interface circuit with high voltage tolerant and PCI compliant capabilities,Jian Zhang; Xuewu Li; Zhiping Wen; Lei Chen; Huabo Sun; Yanjun Lin,,,primeasia2010.txt
+2,2010,paper,A 1.1 GHz 8B/10B encoder and decoder design,Qi Wang; Si-liang Hua; Dong-hui Wang,,,primeasia2010.txt
+2,2010,paper,Design of RapidIO logical core based on safety arbitration mechanisms,Wu Fengfeng; Jia Song; Yang Kai; Zhao Xiongbo; Wu Guirong,,,primeasia2010.txt
+2,2010,paper,A low jitter 2.125GHz serial link for optical transmission,Zhongyuan Hou; Junhua Liu; Fan Yang; Xin Zhang,,,primeasia2010.txt
+2,2010,paper,Buffer design based on flow control in RapidIO,Xiongbo Zhao; Song Jia; Yuan Wang; Guirong Wu; Fengfeng Wu; Kai Yang,,,primeasia2010.txt
+2,2010,paper,High PSRR and high-order curvature-compensated bandgap voltage reference,Qi Yu; Wan-dong Zhang; Hong-Lin Chen; Ning Ning; Chun-jian Deng,,,primeasia2010.txt
+2,2010,paper,A digital compensation technique for a current reference in an ultra-wide temperature range,Bo Zhao; Huazhong Yang; Hui Wang,,,primeasia2010.txt
+2,2010,paper,Design of reference voltage source integrated in LCoS chip,Liu Huigang; Geng Weidong; Liu Yanyan,,,primeasia2010.txt
+2,2010,paper,An op amp-less band-gap voltage reference with high PSRR and low voltage,Xu Min; Yang Wei-ming; Yang Wu-tao; Zou Jing; Zhou Yi-chua,,,primeasia2010.txt
+2,2010,paper,"Design of wide power supply, high performance voltage regulator with BCD process",Zhidong Liu; Xigen Jin; Ning Jin; Yuan He; Yuhua Cheng,,,primeasia2010.txt
+2,2010,paper,A Variable Bitline Data Cache for low power design,Jiongyao Ye; Takahiro Watanabe,,,primeasia2010.txt
+2,2010,paper,A low-power 8-read 4-write register file design,Hao Yan; Yan Liu; Dong-hui Wang; Chao-huan Hou,,,primeasia2010.txt
+2,2010,paper,Design and implementation of 8-bit RISC MCU,Yanfen Chen; Wuchen Wu; Ligang Hou; Jie Hu,,,primeasia2010.txt
+2,2010,paper,An universal design of low-power processor based on LED lighting control system by using solar cells,Hu Jie; Pan Jing; Wu Wu-chen; Hou Li-gang,,,primeasia2010.txt
+2,2010,paper,Efficient FPGA implementation of cloud detection for real-time remote sensing image processing,Na Shan; Xiaomu Wang; Zhen-song Wang,,,primeasia2010.txt
+2,2010,paper,An improved design approach for high order switched-capacitor band-pass filters,Jian Zhang; Yan Liu; Si-liang Hua; Dong-hui Wang; Chao-huan Hou,,,primeasia2010.txt
+2,2010,paper,A very low power 0.7 V subthreshold fully programmable Gaussian function generator,Fei Li; Chip-Hong Chang; Liter Siek,,,primeasia2010.txt
+2,2010,paper,A low noise PLL based FM audio transmitter in 0.35 &#x03BC;m CMOS technology,Yan Lu; Yiming Huo; Tao Tao; Johan Wernehag; Henrik Sjoland,,,primeasia2010.txt
+2,2010,paper,Design for OLED microdisplay,Ying Wang,,,primeasia2010.txt
+2,2010,paper,Inverstigation of high turn-on speed MOS-Triggered SCR in 0.13&#x03BC;m CMOS process,Bo Song; Yan Han; Fei Ma; Kenhan Zhu,,,primeasia2010.txt
+2,2010,paper,A method to reduce process-related sensitivity in sub-threshold ICs and its circuit implementation,Luo Hao; Han Yan; Ray C. C. Cheung,,,primeasia2010.txt
+2,2010,paper,Recursive digital filter design based on FRM approach,Tian Shen; Yong Ching Lim,,,primeasia2010.txt
+2,2010,paper,A fast complete deblocking filter on a coarse-grained reconfigurable processor supporting H.264 high profile decoding,Wen Jia; Leibo Liu; Shouyi Yin; Min Zhu; Zhihua Wang,,,primeasia2010.txt
+2,2010,paper,4k-point FFT algorithms based on optimized twiddle factor multiplication for FPGAs,Fahad Qureshi; Syed Asad Alam; Oscar Gustafsson,,,primeasia2010.txt
+2,2010,paper,The arithmetic of tracking before detecting of dim infrared targets based on particle filter,Ji Qingbo; Yang Yang,,,primeasia2010.txt
+2,2010,paper,A new adaptive Soft-in Soft-out decoding method of error resilient arithmetic codes,Yuye Pang; Mi Wen; Junjie Yang,,,primeasia2010.txt
+2,2010,paper,A RF remote-control transceiver with zero-standby power based on RFID technology,Linlin Chen; Ziqiang Wang; Chen Jia; Fule Li; Wenhan Hao; Bin Xiao; Chun Zhang; Zhihua Wang,,,primeasia2010.txt
+2,2010,paper,Low power communication security design for RFID applications,Ying-Liang Chen; Chien-Chang Lai; Yeng-Chang Huang; Yu-Jung Huang,,,primeasia2010.txt
+2,2010,paper,The integrated implementation of Whirlpool and AES on FPGA,Jianhua He; Hu Chen; Huaqiang Huang,,,primeasia2010.txt
+2,2010,paper,Implementation of the cosine law for location awareness system,Pei-Ju Lin; Yeng-Chang Huang; Yu-Jung Huang; Ming-Dou Ker,,,primeasia2010.txt
+2,2010,paper,Low-cost RFID authentication under the EPCglobal framework,Hung-Lin Li; Chien-Chang Lai; Ying-Liang Chen; Yu-Jung Huang,,,primeasia2010.txt
+2,2010,paper,ASIC design of UHF RFID reader digital baseband,Jing Liu; Yihao Chen; Bin Gu; Runxi Zhang; Feng Ran; Zongsheng Lai,,,primeasia2010.txt
+2,2010,paper,"A 20db, 250M CMOS Variable Gain Amplifier for GPS receiver",Li Xiao-qing; Dong Li-min; Peng Xiao-hong,,,primeasia2010.txt
+2,2010,paper,A 2.4GHz high efficient monolithic Class E power amplifier,Su Jie; Zhang Shulin; Chen Lei; Tian Liang; Zhou Jin; Ruan Ying; Ran Feng; Lai Zongsheng,,,primeasia2010.txt
+2,2010,paper,"A fully integrated, highly linear SiGe BiCMOS class-AB power amplifier targeting 2.4GHz applications",Zhang Shulin; Su Jie; Chen Lei; Tian Liang; Zhou Jin; Ruan Ying; Liu Shengfii; Zhang Wei; Hua Lin; Ran Feng; Lai Zongsheng,,,primeasia2010.txt
+2,2010,paper,A unique calibration method testified by X-band polarimetric radar,Chang Yuliang; Li Yongzhen; Wang Xuesong; Xiao Shunping,,,primeasia2010.txt
+2,2010,paper,Simultaneous estimation of AOA and polarization using differently polarized antennas,Chang Yuliang; Li Yongzhen; Wang Xuesong; Xiao Shunping,,,primeasia2010.txt
+2,2010,paper,A 2.4GHz monolithic SiGe power amplifier for Wireless-LAN transceiver,Ying Ruan; Lei Chen; Yan Liu; Feng Ran; Zongsheng Lai,,,primeasia2010.txt
+2,2010,paper,Mutual authentication architecture in wireless sensor networks,Chi-Huan Jiang; Hung-Lin Li; Yu-Jung Huang; Wei-Cheng Lin,,,primeasia2010.txt
+2,2010,paper,CORDIC implementation of RSSI localization method,Yen-Chang Huang; Pei-Ju Lin; Yu-Jung Huang; Ming-Dou Ker,,,primeasia2010.txt
+2,2010,paper,A pre-emptive and traffic overflowing based channel allocation scheme for multimedia overlay networks,Fangming Zhao; Juan Hang; Di He,,,primeasia2010.txt
+2,2010,paper,Single relay selection schemes in two-way relaying networks,Yang Fu,,,primeasia2010.txt
+2,2010,paper,The application and improvement of gray correlation alogrithm in multisensor data association,Lin Yun; Li Yibing; Ruolin Zhou,,,primeasia2010.txt
+2,2010,paper,A study of test system for thermal resistance of IGBT,Yueqiang Huang; Changzhi Lu; Xuesong Xie; Yu Fan; Jian Zhang; Xianlei Meng,,,primeasia2010.txt
+2,2010,paper,Scalable Gummel-Poon model for high-speed SiGe HBTs,Zhou Weijian; Cheng Zhiqun; Liu Jun,,,primeasia2010.txt
+2,2010,paper,FEM-based thermal analysis of IGBT,Jian Zhang; Changzhi Lu; Xiaoling Zhang; Yueqiang Huang; Xianlei Meng,,,primeasia2010.txt
+2,2010,paper,Impact of depletion and doping variation in poly gate and energy quantization in the substrate on gate leakage current in a nano-MOSFET,Amit Chaudhry; J. N. Roy,,,primeasia2010.txt
+2,2010,paper,Full adder designed with MOSFET and single-electron transistor hybrid circuit,Bing Cai Sui; Liang Fang; Yaqing Chi,,,primeasia2010.txt
+2,2010,paper,The design and realization of CAN bit timing logic,Guo Jinyan; Hu Yueli,,,primeasia2010.txt
+2,2010,paper,Application of IP core technology to the 1553B bus data traffic,Diao Li-feng; Dai Ming; Lei Jian-ming,,,primeasia2010.txt
+2,2010,paper,Improved on-chip communication architecture for multi-core embedded system,Ning Hou; Duoli Zhang; Gaoming Du; Li Li; Hongbing Pan; Jiawen Wang,,,primeasia2010.txt
+2,2010,paper,High performance Networks on Chip architecture with a new routing strategy for neural network,Yiping Dong; Zhen Lin; Takahiro Watanabe,,,primeasia2010.txt
+2,2010,paper,RIPNoC: A distributed routing scheme for balancing on-chip network load,Zhang Yang; Cao Qinghua,,,primeasia2010.txt
+2,2010,paper,New behavioral modeling method for crossbar-based memristor,Gang Liu; Liang Fang; Nan Li; Bing Cai Sui; Zhi Kui Duan,,,primeasia2010.txt
+2,2010,paper,Accurate EC-ANN modeling for a RF-MEMS extended tuning range varactor,Jie Wang; Lingling Sun; Yaping Liang,,,primeasia2010.txt
+2,2010,paper,Approach of a MEMS gyroscope sensing element simulate and design,Yu Liu; Baisheng Sun; Fuxue Zhang; Ping Yue,,,primeasia2010.txt
+2,2010,paper,Study of MEMS-based high-resistance silicon K-band planar array microstrip antenna,Yidong Guo; Xiaoming Liu; Zhonggan Zhu,,,primeasia2010.txt
+2,2010,paper,Investigation on the sensitivity of direct coupling porous silicon membrane waveguide sensor,Shengfei Pan; Guoguang Rong,,,primeasia2010.txt
+2,2010,paper,High speed low power Soft-Output Viterbi decoder,Gan Ouyang; Liang Liu; Fan Ye; Junyan Ren,,,primeasia2010.txt
+2,2010,paper,A new demodulation method with diversity technique used in MB-OFDM UWB system,Wenyan Su; Liang Liu; Fan Ye; Junyan Ren,,,primeasia2010.txt
+2,2010,paper,"A &#x2014; 131dBc@1M PhaseNoise, 74% spectral efficiency, GA optimized FIR impulse radio UWB transmitter",Jun Li; Ni Xu; Woogeun Rhee; Zhihua Wang,,,primeasia2010.txt
+2,2010,paper,A 3&#x2013;5 GHz all-digital CMOS UWB pulse generator,Lei Wang; Rajasekaran Chandrasekaran; Yong Lian,,,primeasia2010.txt
+2,2010,paper,Very-minimum Periodic Chirp Keying as a novel ultra narrow band communication scheme,Tian Jinpeng; Zheng Guoxin,,,primeasia2010.txt
+2,2010,paper,A 28-&#x03BC;W EEG readout front-end utilizing a current-mode instrumentation amplifier and a source-follower-based LPF,Tan-Tan Zhang; Jin-Tao Li; Pui-In Mak; Mang-I Vai; Peng-Un Mak; Feng Wan; Rui Paulo Martins,,,primeasia2010.txt
+2,2010,paper,A low-power fully differential reconfigurable biomedical electronics interface to detect heart signals,Li Yu; Xiaoying Wang; Lei Wang,,,primeasia2010.txt
+2,2010,paper,A novel response-translating lowpass filter achieving 1.4-to-15-Hz tunable cutoff for biopotential acquisition systems,Chon-Teng Ma; Pui-In Mak; Mang-I Vai; Peng-Un Mak; Sio-Hang Pun; Wan Feng; Rui Paulo Martins,,,primeasia2010.txt
+2,2010,paper,A smart 16-channel front-end system for extracelluar neural recording,Yun Gui; Xu Zhang; Weihua Pei; Beiju Huang; Hongda Chen,,,primeasia2010.txt
+2,2010,paper,Integrated GMR magnetic switch for implantable medical devices,Huachen Zhu; Zhenghong Qian; Xiaowei Huang,,,primeasia2010.txt
+2,2010,paper,Reduction of partial product matrix for high-speed single or multiple constant multiplication,Mathias Faust; Chip-Hong Chang,,,primeasia2010.txt
+2,2010,paper,A practical driver fatigue detection algorithm based on eye state,Ang Liu; Zhichao Li; Lang Wang; Yong Zhao,,,primeasia2010.txt
+3,2011,paper,A nonlinearity digital background calibration algorithm for 2.5bit/stage pipelined ADCs with opamp sharing architecture,Yuan Fei; Sai-Weng Sin; U Seng-Pan; Rui Paulo Martins,,,primeasia2011.txt
+3,2011,paper,A calibration technique for mismatch of capacitor arrays in A/D and D/A converters,Libing Zhou; Liyuan Liu; Dongmei Li,,,primeasia2011.txt
+3,2011,paper,A time-efficient dither-injection scheme for pipelined SAR ADC,Rui Wang; U-Fat Chio; Chi-Hang Chan; Li Ding; Sai-Weng Sin; U Seng-Pan; Zhihua Wang; Rui Paulo Martins,,,primeasia2011.txt
+3,2011,paper,A hardware-effective digital decimation filter implementation for 24-bit &#x0394;&#x03A3; ADC,Yafei Ye; Ting Li; Zhihua Wang; Liyuan Liu; Dongmei Li,,,primeasia2011.txt
+3,2011,paper,A 3.3V to 3.19V low-dropout regulator with frequency compensation strategy without trimming,Yiwei Zhang; Liyuan Liu; Dongmei Li,,,primeasia2011.txt
+3,2011,paper,Investigation of LC-hybrid active power filters in resonances prevention and compensation capabilities,Chi-Seng Lam; Man-Chung Wong; Ying-Duo Han,,,primeasia2011.txt
+3,2011,paper,A FPGA-based power electronics controller for hybrid active power filters,Bo Sun; U-Fat Chio; Chi-Seng Lam; Ning-Yi Dai; Man-Chung Wong; Chi-Kong Wong; Sai-Weng Sin; U Seng-Pan; Rui Paulo Martins,,,primeasia2011.txt
+3,2011,paper,An algorithm for the design of low power linear phase FIR filters,Wen Bin Ye; Ya Jun Yu,,,primeasia2011.txt
+3,2011,paper,A new motion compensation algorithm and new test algorithm to compare the result of motion compensation,Chunchun Chen; Xuewei Chen; Eryan Yang,,,primeasia2011.txt
+3,2011,paper,On-chip process and temperature compensation and self-adjusting slew rate control for output buffer,Ron-Chi Kuo; Hsin-Yuan Tseng; Jen-Wei Liu; Chua-Chin Wang,,,primeasia2011.txt
+3,2011,paper,Theorems on the global convergence of the nonlinear homotopy method for MOS circuits,Dan Niu; Guangming Hu; Yasuaki Inoue,,,primeasia2011.txt
+3,2011,paper,Stability analysis of MEMS gyroscope drive loop based on CPPLL,Huan-ming Wu; Hai-gang Yang; Tao Yin; Hui Zhang,,,primeasia2011.txt
+3,2011,paper,Electromechanical closed-loop with high-Q capacitive micro-accelerometers and pulse width modulation force feedback,Zhen-hua Ye; Hai-gang Yang; Fei Liu; Tao Yin; Qi-song Wu,,,primeasia2011.txt
+3,2011,paper,CUDA-based acceleration of post deblocking filter,Ting Liu; Chunchun Chen; Eryan Yang,,,primeasia2011.txt
+3,2011,paper,High performance JPEG decoder based on FPGA,Junming Shan; Duyao Wang; Eryan Yang,,,primeasia2011.txt
+3,2011,paper,A fast noise variance estimation algorithm,Wenjiang Liu; Tao Liu; Mengtian Rong; Ruolin Wang; Hao Zhang,,,primeasia2011.txt
+3,2011,paper,A real-time heart beat detector and quantitative investigation based on FPGA,Cheng Dong; Chio In Ieong; Mang-I Vai; Peng-Un Mak; Pui-In Mak; Feng Wan,,,primeasia2011.txt
+3,2011,paper,The design of a universal and configurable ASIC for biological stimulation,Weifeng Zhang; Yinan Dong; Jo-Yu Wu; Kea-Tiong Tang; Guoxing Wang,,,primeasia2011.txt
+3,2011,paper,A new ECG signal processing scheme for low-power wearable ECG devices,Yibin Hong; Iniyal Rajendran; Yong Lian,,,primeasia2011.txt
+3,2011,paper,A SiGe BiCMOS Class A power amplifier targeting 5.5GHz application,Yan Qiong; Hua Lin; Chen Lei; Ruan Ying; Su Jie; Zhang Shulin; Zhang Wei; Liu Shengfu; Lai Zongsheng,,,primeasia2011.txt
+3,2011,paper,NTF zero compensation technique for passive sigma-delta modulator,Arshad Hussain; Sai-Weng Sin; U Seng-Pan; Rui Paulo Martins,,,primeasia2011.txt
+3,2011,paper,A 0.7 V DTMOS-based class AB current mirror,Arnon Kanjanop; Varakorn Kasemsuwan,,,primeasia2011.txt
+3,2011,paper,A high-gain fully-differential thermal noise-canceling CMOS front-end amplifier,Puttachai Chimpleekul; Varakorn Kasemsuwan,,,primeasia2011.txt
+3,2011,paper,Compact distributed RLCG interconnect models &#x2014; Signal transient response for dispersionless interconnect,Jing Xia; Chi Liu; Xinnan Lin; Wei Zhao; Yu Han; Aixi Zhang; Jin He,,,primeasia2011.txt
+3,2011,paper,Multiple continuous error correct code for high performance network-on-chip,Bin Wang; Jing Xie; Zhigang Mao; Qin Wang,,,primeasia2011.txt
+3,2011,paper,Non-linear partitioning for decimal logarithm approximation,Chetan Vudadha; Sreehari Veeramachaneni; M. B. Srinivas,,,primeasia2011.txt
+3,2011,paper,Reconfigurable adders for Binary/BCD addition/subtraction,Syed Ershad Ahmed; Sreehari Veeramanchaneni; N Moorthy Muthukrishnan; M. B. Srinivas,,,primeasia2011.txt
+3,2011,paper,Conditional sum block for high sparse adders,P Sai Phaneendra; Sreehari Veeramachaneni; N Moorthy Muthukrishnan; M. B. Srinivas,,,primeasia2011.txt
+3,2011,paper,A 3.9 pJ/pulse differential IR-UWB pulse generator in 90 nm CMOS,Kin Keung Lee; Oivind Naess; Tor Sverre Bassen Lande,,,primeasia2011.txt
+3,2011,paper,A novel digital predistortion technique for class-E PA with delay mismatch estimation,U-Wai Lok; Pui-In Mak; Wei-Han Yu; Rui Paulo Martins,,,primeasia2011.txt
+3,2011,paper,A 0.13-&#x03BC;m CMOS 0.8&#x2013;10.6GHz low noise amplifier with active balun for multi-standard applications,Kaichen Zhang; Wei Li; Fan Ye; Ning Li; Junyan Ren,,,primeasia2011.txt
+3,2011,paper,Memory efficient LDPC decoder design,Yuan Yao; Wei Liang; Fan Ye; Junyan Ren,,,primeasia2011.txt
+3,2011,paper,A double active-decoupling technique for reducing package effects in a cognitive-radio balun-LNA,Miao Liu; Pui-In Mak; Yao-Hua Zhao; Rui Paulo Martins,,,primeasia2011.txt
+3,2011,paper,An effective buffer space management in Serial RapidIO endpoint,Wu Fengfeng; Jia Song; Wang Yuan,,,primeasia2011.txt
+4,2012,session,Plenary talk,P. V. Ananda Mohan,,,primeasia2012.txt
+4,2012,keynote,Microelectronics-based Implantable Devices for Bio-Medical Applications,Takashi Tokuda,Plenary talk,,primeasia2012.txt
+4,2012,session,DSP Building Blocks & VLSI Technology,P. A. Govindacharyulu,,,primeasia2012.txt
+4,2012,paper,A Reconfigurable Parallel Prefix Ling Adder with modified Enhanced Flagged Binary logic,Soumya Ganguly; Abhishek Mittal; Syed Ershad Ahmed,DSP Building Blocks & VLSI Technology,,primeasia2012.txt
+4,2012,paper,Design and error analysis of a scale free CORDIC unit with corrected scale factor,N Prasad; Ayas Kanta Swain; Kamala Kanta Mahapatra,DSP Building Blocks & VLSI Technology,,primeasia2012.txt
+4,2012,paper,HotSpot minimization using fine-grained DVS architecture at 90 nm technology,Rajdeep Mukherjee; Priyankar Ghosh; Ajit Pal,DSP Building Blocks & VLSI Technology,,primeasia2012.txt
+4,2012,paper,Leakage power recovery in spare cells by using state dependent leakage tables from library models,Brajesh Kumar; N. S. Murthy Sharma; K. Lal Kishore; Nitika Goel,DSP Building Blocks & VLSI Technology,,primeasia2012.txt
+4,2012,paper,A low power CMOS voltage mode SRAM cell for high speed VLSI design,Prashant Upadhyay; R. Kar; D. Mandal; S. P. Ghoshal,DSP Building Blocks & VLSI Technology,,primeasia2012.txt
+4,2012,paper,LOBS: Local background subtracter for video surveillance,Kalyan Kumar Hati; Pankaj Kumar Sa; Banshidhar Majhi,DSP Building Blocks & VLSI Technology,,primeasia2012.txt
+4,2012,session,Keynote Session: Women in Engineering,Kaleem Fatima,,,primeasia2012.txt
+4,2012,keynote,Microelectronics and Opportunities for Women Engineers,Y. V. S. Lakshmi,Keynote Session: Women in Engineering,,primeasia2012.txt
+4,2012,session,Women in Engineering,N. Vasantha,,,primeasia2012.txt
+4,2012,paper,Near lossless image compression system,A. S. Mamatha; Vipula Singh,Women in Engineering,,primeasia2012.txt
+4,2012,paper,Studies on the dependence of breakdown voltages LDMOS devices on their structure and doping profiles of LDD regions,S. Roji Marjorie; P. A. Govindacharyulu; K. Lal Kishore,Women in Engineering,,primeasia2012.txt
+4,2012,paper,Design of highly efficient charge pump for energy harvesting RFID applications,Shaik Shabana; Chandra Thej; Hari Sankar; Rajesh Pandava; Ashudeb Dutta; Shiv Govind Singh,Women in Engineering,,primeasia2012.txt
+4,2012,paper,Design and analysis of five port router for network on chip,S Swapna; Ayas Kanta Swain; Kamala Kanta Mahapatra,Women in Engineering,,primeasia2012.txt
+4,2012,session,Power Electronics I,U. M. Rao,,,primeasia2012.txt
+4,2012,paper,A fast hysteretic buck DC-DC converter with start-up overshoot suppression technique,Kun-Chun Chang; Chin-Long Wey,Power Electronics I,,primeasia2012.txt
+4,2012,paper,"Bidirectional flyback DC-DC converter for hybrid electric vehicle: Utility, working and PSPICE computer model",Mohd. Kashif,Power Electronics I,,primeasia2012.txt
+4,2012,paper,A voltage-mode hysteretic boost DC-DC converter with dual control modes,Chung-Hsien Hsu; Tai-Wei Chang; Chin-Long Wey,Power Electronics I,,primeasia2012.txt
+4,2012,paper,Comparison of three popular control strategies used in shunt active power filters,Anant Naik; Uday Kumar Yaragatti,Power Electronics I,,primeasia2012.txt
+4,2012,session,Digital Design,S. K. Sahoo,,,primeasia2012.txt
+4,2012,paper,Variable input delay CMOS logic for dynamic IR drop reduction,Brajesh Kumar; N. S. Murthy Sharma; K. Lal Kishore; A. Rajakumari,Digital Design,,primeasia2012.txt
+4,2012,paper,Design of encoder for ternary logic circuits,P Viswa Saidutt; V Srinivas; P Sai Phaneendra; N Moorthy Muthukrishnan,Digital Design,,primeasia2012.txt
+4,2012,session,Power Electronics II,Banakara Basavaraja,,,primeasia2012.txt
+4,2012,paper,Harmonic load impedance modelling of Television set using Kalman filtering algorithm and experimental verification,Sunil Kumar Gunda; T. Ravi Kumar; D. V. S. S. Siva Sarma,Power Electronics II,,primeasia2012.txt
+4,2012,paper,"Control of Buck converter by Polynomial, PID and PD controllers",E R C S MadhuKiran; Partha Saradhi Thota; Bitra Sridhar; Kanupuru Dileesh,Power Electronics II,,primeasia2012.txt
+4,2012,session,Keynote Session I,Y. Yoganandam,,,primeasia2012.txt
+4,2012,keynote,"Roll out of 3G, 4G and LTE - Progress and Challenges",T. H. Chowdary,Keynote Session I,,primeasia2012.txt
+4,2012,session,VLSI Signal Processing (Image and Video),Kaleem Fatima,,,primeasia2012.txt
+4,2012,paper,"An efficient, adaptive unsharp masking based interpolation for video intra frame up-sampling",Aditya Acharya; Sukadev Meher,VLSI Signal Processing (Image and Video),,primeasia2012.txt
+4,2012,paper,VLSI architecture for MQ coder in JPEG2000,G. Ramulu; S. Sharath Chandra; A T Rajesh Kumar; A Sarveswara Rao; M. Madana Gopal,VLSI Signal Processing (Image and Video),,primeasia2012.txt
+4,2012,paper,Pass-parallel VLSI architecture of BPC for embedded block coder in JPEG2000,Ramulu Gavvala; M. Madana Gopal; S. Sharath Chandra; Srinivasa Rao,VLSI Signal Processing (Image and Video),,primeasia2012.txt
+4,2012,paper,Analysis of propagation delay in mixed carbon nanotube bundle as global VLSI interconnects,Pankaj Kumar Das; Manoj Kumar Majumder; B. K. Kaushik; S. Dasgupta,VLSI Signal Processing (Image and Video),,primeasia2012.txt
+4,2012,session,Keynote Session II,N Moorthy Muthukrishnan,,,primeasia2012.txt
+4,2012,keynote,MEMS Technology Development at SITAR,A. Linga Moorthy,Keynote Session II,,primeasia2012.txt
+4,2012,session,Analog Mixed Signal VLSI Design,P. V. Ananda Mohan; Ramesh Vaddi,,,primeasia2012.txt
+4,2012,paper,Optimized delay and power performances in multilayer graphene nanoribbon interconnects,K. Narasimha Reddy; Manoj Kumar Majumder; B. K. Kaushik; B. Anand; Pankaj Kumar Das,Analog Mixed Signal VLSI Design,,primeasia2012.txt
+4,2012,paper,Design of an ultra-low powered DC-DC buck converter for wireless sensor networks,Soumik Sarkar; Ashis Maity; Amit Patra,Analog Mixed Signal VLSI Design,,primeasia2012.txt
+4,2012,paper,Enhanced bias-flip rectifier with ultra-low power control for piezo electric energy harvester in the microwatt application scenario,Ramesh Vaddi; Sudeb Dasgupta,Analog Mixed Signal VLSI Design,,primeasia2012.txt
+4,2012,paper,Analog VLSI design of neural network architecture for implementation of forward only computation,Adoni Arun; Harshvardhan Srivastava; Subha Mada; M. B. Srinivas,Analog Mixed Signal VLSI Design,,primeasia2012.txt
+4,2012,paper,A low power CMOS current mode bandgap reference circuit with low temperature coefficient of output voltage,Mahesh Kumar Adimulam; Krishna Kumar Movva,Analog Mixed Signal VLSI Design,,primeasia2012.txt
+4,2012,session,Keynote Session: Microelectronics Education,M. B. Srinivas,,,primeasia2012.txt
+4,2012,keynote,VLSI Education: Govt. of India Initiatives,Debashish Dutta,Keynote Session: Microelectronics Education,,primeasia2012.txt
+4,2012,session,VLSI Routing,K. Subbarangiah,,,primeasia2012.txt
+4,2012,paper,Crosstalk noise estimation for generic RLC trees with capacitive coupling,V. Maheshwari; K. Khare; R. Kar; D. Mandal; A. K. Bhattacharjee,VLSI Routing,,primeasia2012.txt
+4,2012,paper,L2STAR: A Star Type level-2 2D Mesh architecture for NoC,Prasun Ghosal; Tuhin Subhra Das,VLSI Routing,,primeasia2012.txt
+4,2012,paper,Hexagonal minimum Steiner tree construction for Y architecture: A case of non-Manhattan routing,Prasun Ghosal; Arunava Biswas,VLSI Routing,,primeasia2012.txt
+4,2012,paper,High-speed architecture for Advanced Encryption Standard Algorithm,Rashmi Ramesh Rachh; P. V. AnandaMohan; B. S. Anami,VLSI Routing,,primeasia2012.txt
+4,2012,session,Nanotechnology,N Moorthy Muthukrishnan,,,primeasia2012.txt
+4,2012,paper,Universal reversible logic gate design for low power computation at nano-scale,Maumita Maity; Prasun Ghosal; Bishwarup Das,Nanotechnology,,primeasia2012.txt
+4,2012,paper,A high-speed reversible low-power Error Tolerant Adder,MA Raheem; Harsh Gupta; Kaleem Fatima; Osman Adil,Nanotechnology,,primeasia2012.txt
+4,2012,paper,Available transfer capability enhancement by using Particle Swarm Optimization algorithm based FACTS allocation,S Venkata Padmavathi; Sarat Kumar Sahu; A Jayalakshmi,Nanotechnology,,primeasia2012.txt
+4,2012,session,"Posters, December 6",M. Geetha Kumari,,,primeasia2012.txt
+4,2012,paper,Optimization of optical and electrical behaviour of quantum well based GaN-InGaN blue LED,Sourav Ghosh; Umesh Prasad Gomes; D. Biswas,"Posters, December 6",,primeasia2012.txt
+4,2012,paper,Low power low jitter phase locked loop for high speed clock generation,Gauri Shankar Singh; Devesh Singh; S. Moorthi,"Posters, December 6",,primeasia2012.txt
+4,2012,paper,Experimental verification of FPGA controller based Series Active Filter,K. Venkatraman; T. R. Aasish; M. P. Selvan; S. Moorthi,"Posters, December 6",,primeasia2012.txt
+4,2012,paper,Delay model for VLSI RLCG global interconnects line,V. Maheshwari; Amar Baboo; Brajesh Kumar; R. Kar; D. Mandal; A. K. Bhattacharjee,"Posters, December 6",,primeasia2012.txt
+4,2012,paper,Asynchronous 8-bit pipelined ADC for self-triggered sensor based applications,Sivaram Prasad Kopparthy; Ishit Makwana; Anu Gupta,"Posters, December 6",,primeasia2012.txt
+4,2012,paper,Vertical interconnect modeling between GCPWs in LTCC technology,Ch L N Pavan; K C James Raju,"Posters, December 6",,primeasia2012.txt
+4,2012,session,"Posters, December 7",Subha Mada,,,primeasia2012.txt
+4,2012,paper,Efficient channel estimation technique for LTE air interface,Manda Rajarao; R V Raja Kumar; Divya Madhuri; Madhavi Latha,"Posters, December 7",,primeasia2012.txt
+4,2012,paper,A high speed and area efficient Booth recoded Wallace tree multiplier for fast arithmetic circuits,M Jagadeshwar Rao; Sanjay Dubey,"Posters, December 7",,primeasia2012.txt
+4,2012,paper,A robust approach for qualitative compression in JPEG 2000 standard,Shaik. Mahaboob Basha; B. C. Jinaga,"Posters, December 7",,primeasia2012.txt
+4,2012,paper,A technique to increase noise-tolerance in dynamic digital circuits,Preetisudha Meher; Kamala Kanta Mahapatra,"Posters, December 7",,primeasia2012.txt
+4,2012,paper,Bist controller with efficient decoder and adder for high speed embedded memory applications,M. Parvathi; N. Vasantha; K. Satya Prasad,"Posters, December 7",,primeasia2012.txt
+5,2013,paper,A low power continuous time band pass sigma delta modulator using linearity enhanced OTA,Mohammed Arifuddin Sohel; K. Chenna Keshava Reddy; Maliha Naaz; Mohd Abdul Naseeb,,,primeasia2013.txt
+5,2013,paper,Cascaded load inverter configuration for induction cooking application,P. Sharath Kumar; N. Vishwanathan; Bhagwan K. Murthy,,,primeasia2013.txt
+5,2013,paper,A new approach to fast tracking and low cost single exponential model photovoltaic system,Venkata Ratnam Kolluru; Kamala Kanta Mahapatra; Bidyadhar Subudhi,,,primeasia2013.txt
+5,2013,paper,Modeling of redundancy analyzer in BISR for RAM,Ragi Sujana; Muddapu Asha Rani,,,primeasia2013.txt
+5,2013,paper,A 4.2GS/s 4-bit ADC in 45nm CMOS technology,Manoj Kumar; Saloni Varshney,,,primeasia2013.txt
+5,2013,paper,Implementation of a full adder circuit with new full swing EX-OR/EX-NOR gate,Sarada Musala; B. Rajasekhara Reddy,,,primeasia2013.txt
+5,2013,paper,A power gating GALS interface implementation,A. Rajakumari; N. S. Murthy Sharma; K. Lal Kishore; Vasantha Kumar Petta,,,primeasia2013.txt
+5,2013,paper,"A high gain, high CMRR two-stage fully differential amplifier using g<inf>m</inf>/I<inf>d</inf> technique for bio-medical applications",K N Abhilash; Shakthi Bose; Anu Gupta,,,primeasia2013.txt
+5,2013,paper,2:1 Multiplexer based design for ternary logic circuits,Chetan Vudadha; Sowmya Katragadda; P Sai Phaneendra,,,primeasia2013.txt
+5,2013,paper,Modeling and simulation of static var compensator to enhance the power system security,S Venkata Padmavathi; Sarat Kumar Sahu; A Jayalaxmi,,,primeasia2013.txt
+5,2013,paper,High voltage LDMOSFET modeling using BSIM6 as intrinsic-MOS model,Jyoti Ranjan Sahoo; Harshit Agarwal; Chandan Yadav; Pragya Kushwaha; Sourabh Khandelwal; Renaud Gillon; Yogesh Singh Chauhan,,,primeasia2013.txt
+5,2013,paper,Simulation &amp; analysis of different parameters of various levels of cascaded H bridge multilevel inverter,Hema Latha Javvaji; B. Basa Varaja,,,primeasia2013.txt
+5,2013,paper,BCI controller based on imagery activity using shortest path algorithm,D. Hari Krishna; N. V. Jagadeesh; I. A. Pasha; T. Satya Savithri,,,primeasia2013.txt
+5,2013,paper,Power efficient reconfigurable charge pump for micro scale energy harvesting,Akash Kumar Gupta; Akarsh Joshi; Vishal Gajare; H S Ghanshyam; Ashudeb Dutta,,,primeasia2013.txt
+5,2013,paper,"Robust, ultra fast data sensing technique for low power asymmetrical SRAM with self-shut-off feature",B. S. Reniwal; Santosh kumar Vishvakarma; D. Dwivedi,,,primeasia2013.txt
+5,2013,paper,Analysis of induction generators and advanced power electronic converters for wind energy conversion technology,K. Kalyan Raj; R. Srinivasa Rao,,,primeasia2013.txt
+5,2013,paper,Modeling and simulation of 8/6 pole switched reluctance motor with closed loop speed control,Manoj Kumar; G. Radha Krishna Murthy,,,primeasia2013.txt
+5,2013,paper,An efficient shielding effectiveness analysis of rectangular box perforated with numerous apertures by transmission line model,G. Kameswari; V. Gopi; V. Bharat Kumar; P. V. Y. JayaSree,,,primeasia2013.txt
+5,2013,paper,Impact of channel length &amp; oxide thickness variation in an asymmetric SGOI-TFET,Sweta Chander; S. Baishya,,,primeasia2013.txt
+5,2013,paper,Frequency compensation in two-stage operational amplifiers for achieving high 3-dB bandwidth,Siddharth Malhotra; Abhinav Mishra; B R Rakesh; Anu Gupta,,,primeasia2013.txt
+5,2013,paper,Effect of particles and contaminants on the static response of a rectangular MEMS diaphragm due to adverse clean room environment &#x2014; Simulation studies,Srinivasa Rao Vutla; Prasant Kumar Patnaik; Karman Ramaswamy; Srinivasa Prakash Regalla; M. B. Srinivas,,,primeasia2013.txt
+5,2013,paper,An image representation scheme by hybrid compressive sensing,V Pavithra; S M Renuka Devi,,,primeasia2013.txt
+5,2013,paper,Design of programmable Op-Amps with minimized DC variations at output,Mohd Ziauddin Jahangir; Chandra Sekhar Paidimarry,,,primeasia2013.txt
+5,2013,paper,A fixed width scheme for reconfigurable recursive multipliers,K. V. S. Sashank; Syed Ershad Ahmed,,,primeasia2013.txt
+5,2013,paper,Optimal positioning of superconducting fault current limiter in smart grid applications,K. Mahender; B. Subhash,,,primeasia2013.txt
+5,2013,paper,A modified CDMA scheme based NOC architecture for complex SOC applications,Talla Vamshi; T. Satya Savithri,,,primeasia2013.txt
+5,2013,paper,A novel concurrent BIST architecture for register based recording and windowed playback,MA Raheem; Kartik Kailas,,,primeasia2013.txt
+5,2013,paper,Modeling of DC-DC boost converter using fuzzy logic controller for solar energy system applications,T. Haripriya; Alivelu Manga Parimi; U. M. Rao,,,primeasia2013.txt
+5,2013,paper,An enhanced recycling folded cascade OTA with a positive feedback,Pravanjan Patra; Pankaj Kumar Jha; Ashudeb Dutta,,,primeasia2013.txt
+5,2013,paper,A Gaussian mixture model with Gaussian weight learning rate and foreground detection using neighbourhood correlation,Deepak Kumar Panda; Sukadev Meher,,,primeasia2013.txt
+5,2013,paper,Real time implementation of digital filter on control strategy of DSTATCOM for load compensation under distorted utility condition,Gokulananda Sahu; Kamala Kanta Mahapatra,,,primeasia2013.txt
+5,2013,paper,A provably good performance centric NoC topology,Tuhin Subhra Das; Prasun Ghosal,,,primeasia2013.txt
+5,2013,paper,A surface potential based model for GaN HEMTs,Shantanu Agnihotri; Sudip Ghosh; Avirup Dasgupta; Yogesh Singh Chauhan; Sourabh Khandelwal,,,primeasia2013.txt
+5,2013,paper,Performance evalulation of different routing algorithms in Network on Chip,Jayant Kumar Singh; Ayas Kanta Swain; Tetala Neel Kamal Reddy; Kamala Kanta Mahapatra,,,primeasia2013.txt
+5,2013,paper,"Design, analysis, and modelling of a MEMS capacitive microphone for integration into CMOS circuits",Javad Ahmadnejad; Bahram Azizollah Ganji; Arash Nemati,,,primeasia2013.txt
+5,2013,paper,"An efficient RNS-FIR filter implementation using the moduli set {2<sup>k</sup> &#x2212; 1, 2<sup>k</sup>, 2<sup>k&#x2212;1</sup> &#x2212; 1}",Srinivasa Reddy Kotha; Akshit Singhvi; S K Sahoo,,,primeasia2013.txt
+5,2013,paper,DWT — Arnold Transform based audio watermarking,N. V. Lalitha; Srinivasa Rao; P. V. Y. JayaSree,,,primeasia2013.txt
+5,2013,paper,Design of subthreshold wide band down conversion mixer,Nisha Gupta; A R Aravinth Kumar; Ashudeb Dutta; Shiv Govind Singh,,,primeasia2013.txt
+5,2013,paper,Gaussian filter approximation using Levin's transformation for implementation in analog domain,Goutham Makkena; K N Abhilash; M. B. Srinivas,,,primeasia2013.txt
+5,2013,paper,A low power preamplifier latch based comparator using 180nm CMOS technology,Shabi Tabassum; Anush Bekal; Manish Goswami,,,primeasia2013.txt
+5,2013,paper,Voltage quality improvement and harmonic mitigation using custom power devices: DVR and hybrid filters,M. Sharanya; Banakara Basavaraja; M. Sasikala,,,primeasia2013.txt
+5,2013,paper,Design of optimized arithmetic circuits for multiplier realization,Sreehari Veeramachaneni; M. B. Srinivas,,,primeasia2013.txt
+5,2013,paper,FPGA based accelerated orientation calculation in SIFT using luts,Kshitij Agrawal; Shubhajit Roy Chowdhury,,,primeasia2013.txt
+5,2013,paper,A low jitter wide tuning range phase locked loop with low power consumption in 180nm CMOS technology,S. Aditya; S. Moorthi,,,primeasia2013.txt
+5,2013,paper,A MIMO SFBC OFDM scheme for transmission of watermarked medical images over frequency-selective fading channels,P. K. Korrai; M. N. S. Swamy; K. Deergha Rao,,,primeasia2013.txt
+5,2013,paper,Hardware implementation of enhancement of retinal fundus image using Simulink,V. Krishna Sree; P. Sudhakar Rao,,,primeasia2013.txt
+5,2013,paper,Improved internal model controller design to control speed and torque surges for wind turbine driven permanent magnet synchronous generator,D. V. N. Ananth; G. V. Nagesh Kumar; P. V. S. Sobhan; P. Nageswara Rao; N. G. S. Raju,,,primeasia2013.txt
+5,2013,paper,Enhanced energy detection and moving average thresholding for cognitive femtocell networks,M. K. Kaushik; T. Seshatalpa Sai; Y. Yoganandam,,,primeasia2013.txt
+5,2013,paper,Improved seam carving for content-aware image retargeting,Zijuan Zhang; Baosheng Kang; Hong'an Li,,,primeasia2013.txt
+5,2013,paper,Ultra wide band low noise amplifier,A. Ramanjaneyulu; M. Srikanth; K. Pavan Kumar,,,primeasia2013.txt
+5,2013,paper,A comb-type pilot symbol aided channel estimation for STBC based OFDM system over frequency selective channel,Jyoti P. Patra; Poonam Singh,,,primeasia2013.txt
+5,2013,paper,A new design technique of OTA based M-ary modulator and demodulator,Ritika Das; Surya Prakash Tamang; Mousumi Bhanja; Kasturi Ghosh; Baidyanath Ray,,,primeasia2013.txt
+5,2013,paper,RADAR cross section for arbitrary and complex objects,C. Srikar Datta; P. Sai Teja; P. Trinatha Rao; Govind Prasad,,,primeasia2013.txt
+5,2013,paper,Free-band detection from spectrum sensing and analysis,M. K. Kaushik; P. V. Kalyan; Aalhad Parulekar; Y. Yoganandam,,,primeasia2013.txt
+5,2013,paper,"32/28nm Educational Design Kit: Capabilities, deployment and future",R. Goldman; K. Bartleson; T. Wood; K. Kranen; V. Melikyan; E. Babayan,,,primeasia2013.txt
+6,2015,paper,Characterization of BE-SONOS flash memory using rare-earth materials in tunnel barrier with improved memory dynamics,Mansimran Kaur; Deepika Gupta; Vikas Vijayvargiya; Santosh kumar Vishvakarma; Vaibhav Neema,,,primeasia2015.txt
+6,2015,paper,A design of 2nd order DT sigma-delta modulator for medical implants,MA Raheem; K. Manjunatha Chari; Mohammed Arifuddin Sohel; M. A. Mushahhid Majeed,,,primeasia2015.txt
+6,2015,paper,Clutter reduction using background subtraction of Ground Penetrating Radar for landmine detection,Smitha N; Vipula Singh,,,primeasia2015.txt
+6,2015,paper,1.2 mW 2.4 GHz PLL for ZigBee and BLE standard in single-well 0.18 µm CMOS with efficient divider architecture,Purushothama Chary P; Rizwan Shaik Peerla; Sesha Sairam Regulagadda; Mohd Abdul Naseeb; Amit Acharyya; Rajalaksmi P; Debashis Mandal; Ashudeb Dutta,,,primeasia2015.txt
+6,2015,paper,A 43-nW 10-bit 1-kS/s SAR ADC in 180nm CMOS for biomedical applications,Kunal Yadav; Pravanjan Patra; Ashudeb Dutta,,,primeasia2015.txt
+6,2015,paper,Design and implementation of 15-4 compressor using 1-bit Semi Domino full adder at 28nm technology,G. Raju; S. Aruna; G. Ranjith Kumar; S. Vasu Krishna,,,primeasia2015.txt
+6,2015,paper,Charge pump circuit with improved absolute current deviation and increased dynamic output voltage range across PVT variations,Suraj Gupta; Sabir Ali Mondal; Hafizur Rahaman,,,primeasia2015.txt
+6,2015,paper,A five level cascaded H-bridge multilevel STATCOM,Ch. Lokeshwar Reddy; P. Satish Kumar; M. Sushama; N. N. V. Surendra Babu,,,primeasia2015.txt
+6,2015,paper,Current mode biquadratic universal filter,Ajay Kumar Kushwaha; Sajal K. Paul,,,primeasia2015.txt
+6,2015,paper,A comparative study of 6T-SRAM cell designed using Symmetrical Double Gate MOSFET and Symmetrical Double Gate Ferroelectric FET,Mulaka Haranadha Reddy; Srivatsava Jandhyala,,,primeasia2015.txt
+6,2015,paper,DCT and CORDIC on a novel configurable hardware,Nupur Jain; Biswajit Mishra,,,primeasia2015.txt
+6,2015,paper,A novel FPGA based digital octa-rate clock and data recovery circuit,Burugula Sai Sankalp; N Jagan Mohan Reddy; Boya Pradeep Kumar; Chandra Sekhar Paidimarry,,,primeasia2015.txt
+6,2015,paper,An improved block based EZW technique for low dynamic range image compression,Ch. Naveen; V. R. Satpute; A. G. Keskar,,,primeasia2015.txt
+6,2015,paper,Design and simulation of programmable band-gap reference circuit,Mohd Ziauddin Jahangir; P. Chandrasekhar; N. V. Koteswara Rao,,,primeasia2015.txt
+6,2015,paper,Implementation of turbo codes using verilog-HDL and estimation of its error correction capability,Tepoju Vivek Vardhan; Bandi Neeraja; Boya Pradeep Kumar; Chandra Sekhar Paidimarry,,,primeasia2015.txt
+6,2015,paper,H-shaped microstrip antenna for broadband communications at 60 GHz,A. Mehta; R. Ramer; L. Gong; S. Sachdeva,,,primeasia2015.txt
+6,2015,paper,Tunnel transistors with circuit co-design in designing reliable logic gates for energy efficient computing,Sadulla Shaik; K Sri Rama Krishna; Ramesh Vaddi,,,primeasia2015.txt
+6,2015,paper,Ultra low power 128 byte memory design based on D-Latch in 0.18 µm process,Saurabh Tripathi; Nupur Jain; Biswajit Mishra,,,primeasia2015.txt
+6,2015,paper,Noise figure analysis of 2.5 GHz folded cascode LNA using high-Q layout optimized inductors,Shashank Tiwari; Venkata Narayana Rao Vanukuru; Jayanta Mukherjee,,,primeasia2015.txt
+6,2015,paper,Design of current reuse based Differential Merged LNA-Mixer (DMLNAM) and two-stage Dual Band LNA with two gain modes in 65nm technology,M. Ganesh Lakshmana Kumar; Sesha Sairam Regulagadda; Jitendra Kumar Das; Ashudeb Dutta,,,primeasia2015.txt
+6,2015,paper,A low hardware complexity time domain quantizer for wideband multibit - ADCs,Pankaj Kumar Jha; Pravanjan Patra; Ashudeb Dutta,,,primeasia2015.txt
+6,2015,paper,Radiation hardened high resolution timing generator,S. Balaji; S. Ramasamy,,,primeasia2015.txt
+6,2015,paper,Analysis of TCR as a reactive power compensator,Mohammed Imran; Shafeen Azeez,,,primeasia2015.txt
+6,2015,paper,Stimulation driver circuits for non rectangular stimuli in biomedical implants,Rathna C,,,primeasia2015.txt
+6,2015,paper,Solar-powered spike-based communication system with analog back scatter,Javed S Gaggatur; Manjunath Machnoor,,,primeasia2015.txt
+6,2015,paper,Verilog implementation of adaptive compression of RGB images at low bit rates,Arjun T V; Pranose J Edavoor; Sithara Raveendran; Sumesh K P; Nithin Kumar Y. B; Vasantha M. H; Dheeraj Sharma,,,primeasia2015.txt
+6,2015,paper,An area efficient Q-format multiplier with high performance for digital processing applications,Vaddempudi Koteswara Rao; Karnati Lavanya,,,primeasia2015.txt
+6,2015,paper,Modeling and design of 700W digital average current mode controlled multiphase bidirectional DC-DC converter,Suryanarayana K; H N Nagaraja,,,primeasia2015.txt
+7,2017,paper,Enhancing magnetic IEDs detection method utilizes an AMR-based magnetic field sensor,Hamzah Naser Alrawi; Widad Ismail,,,primeasia2017.txt
+7,2017,paper,Proposing an enhanced approach of threshold voltage extraction for nano MOSFET,Yashu Swami; Sanjeev Rai,,,primeasia2017.txt
+7,2017,paper,"An efficient residue-to-binary converter for the moduli set {2n−1−1, 2n+k, 2n−1}",Madhavi Latha; Rashmi Ramesh Rachh; P. V. Ananda Mohan,,,primeasia2017.txt
+7,2017,paper,THz radiation in graphene based on quasi-ballistic electron reflection,Badrul Iman Abidin; Yeoh Keat Hoe; Yong Thian Khok; Ong Duu Sheng,,,primeasia2017.txt
+7,2017,paper,Optimised completion detection circuits for null convention logic pipelines,Prashant Dabholkar; Paul Beckett,,,primeasia2017.txt
+7,2017,paper,Spread of chaotic behavior in scale-free and random networks,Takahiro Chikazawa; Yoko Uwate; Yoshifumi Nishio,,,primeasia2017.txt
+7,2017,paper,Moderate traumatic brain injury identification for MEG data using PU (Positive and Unseen) learning,Waqas Rasheed; Mehwish Saba Bhatti; Nor Hisham bin Hamid; Tong Boon Tang; Zamzuri Idris,,,primeasia2017.txt
+7,2017,paper,2xVDD digital output buffer insensitive to process and voltage variations,Chua-Chin Wang; Pang-Yen Lou; Tsung-Yi Tsai; Yu-Lin Deng; Tzung-Je Lee,,,primeasia2017.txt
+7,2017,paper,Frustrated coupled oscillators with anomalous coupling method,Kazuki Ueta; Yoko Uwate; Yoshifumi Nishio,,,primeasia2017.txt
+7,2017,paper,Area-efficient CMOS implementation of NCL gates for XOR-AND/OR dominated circuits,Aileen Caberos; Shu-Chuan Huang; Fu-Chiung Cheng,,,primeasia2017.txt
+7,2017,paper,Image processing by cellular neural networks with switching two templates,Takahisa Ando; Yoko Uwate; Yoshifumi Nishio,,,primeasia2017.txt
+7,2017,paper,Virtualization detection strategies and their outcomes in public clouds,B. Asvija; R. Eswari; M B. Bijoy,,,primeasia2017.txt
+7,2017,paper,Effects of frequency and voltage on the output of CMOS-MEMS device,A. M. Basuwaqi; M. H. Md Khir; A. Y. Ahmed; Almur. A. S. Rabih; M. U. Mian; J. O. Dennis,,,primeasia2017.txt
+7,2017,paper,Low transient voltage dual loop buck converter using digital charge control technique,Chin-Wei Hsu; Chien-Hung Tsai; Kai-Yu Hu,,,primeasia2017.txt
+7,2017,paper,Transient performance estimation of DLDO by building model in MATLAB Simulink,Kai-Syuan Chang; Chien-Hung Tsai,,,primeasia2017.txt
+7,2017,paper,"A CMOS 180nm class-AB power amplifier with intergrated phase linearizer for BLE 4.0 achieving 11.5dB gain, 38.4% PAE and 20dBm OIP3",Premmilaah Gunasegaran; Jagadheswaran Rajendran; Harikrishnan Ramiah,,,primeasia2017.txt
+7,2017,paper,A single chip 2.4GHz quadrature LNA-IQ mixer in 180nm CMOS technology,Zechariah Balan; Harikrishnan Ramiah; Jagadheswaran Rajendran,,,primeasia2017.txt
+7,2017,paper,Multi-level memristive memory with resistive networks,Aidana Irmanova; Alex Pappachen James,,,primeasia2017.txt
+7,2017,paper,Integrated Class C-VCO — Mixer for 2.45 GHz transmitter in 180nm CMOS technology,Pravinah Nair Shasidharan; Harikrishnan Ramiah; Jagadheswaran Rajendran,,,primeasia2017.txt
+7,2017,paper,Joule heating effect on microdroplet electrowetting platform chip,Noor Faezah Ismail; Nurul Amziah Md Yunus; Nasri Sulaiman; Mohd Nazim Bin Mohtar; Izhal Abdul Halin; Desa Ahmad,,,primeasia2017.txt
+7,2017,paper,LED lighting with remote monitoring and controlling system for indoor greenhouse,Mohd Nazri Khamis; Noor Faezah Ismail; Nurul Amziah Md Yunus; Desa Ahmad,,,primeasia2017.txt
+7,2017,paper,Analysis of dielectrophoresis AC electrokinetic in equilibrium using Matlab,Nurul Amziah Md Yunus; Noor Faezah Ismail; Nicolas G. Green; Desa Ahmad,,,primeasia2017.txt
+7,2017,paper,Electrical characterization of GO at different pH towards MCF7 and MCF10a: Preliminary result,N. S. Mazlan; Siti S. Mat Isa; Muhammad. M. Ramli; L. F. A. Talip; D. S. C. Halin; Rafeezul Mohamed; Mohd Nazim Mohtar,,,primeasia2017.txt
+7,2017,paper,Preliminary results of electrical characterization of GO towards MCF7 and MCF10a at different concentrations,L. F. A. Talip; Siti S. Mat Isa; Muhammad. M. Ramli; N. S. Mazlan; D. S. C. Halin; Rafeezul Mohamed; Mohd Nazim Mohtar,,,primeasia2017.txt
+7,2017,paper,Robust IoT communication physical layer concept with improved physical unclonable function,Seyed Hamidreza Moghadas; Georg Fischer,,,primeasia2017.txt
+7,2017,paper,Generating power-optimal standard cell library specification using neural network technique,S. H. Lim; Y. W. Lim; S. Mashohor; Noor Ain Kamsani; Roslina Mohd Sidek; S. J. Hashim; Fakhrul Zaman Rokhani,,,primeasia2017.txt
+7,2017,paper,Fabrication of fluidic-based memristor sensor for dengue virus detection,Nor Shahanim Mohamad Hadis; Asrulnizam Abd Manaf; Siti Hawa Ngalim; Sukreen Hana Herman; Kazuaki Sawada; Normasni Ad Fauzi,,,primeasia2017.txt
+7,2017,paper,A gain boosting single stage cascode LNA for millimeter-wave applications,Mohammed Mazharuddin Harsoori; Tun Zainal Azni Zulkifli; Umber Abbas; Sami Sattar,,,primeasia2017.txt
+7,2017,paper,Design and simulation of a low-power 0.18 μm CMOS MedRadio band LNA,Mutanizam Abdul Mubin; Arjuna Marzuki; Mohd Tafir Mustaffa; Mohd Fadzil Ain; Tun Zainal Azni Zulkifli,,,primeasia2017.txt
+7,2017,paper,UWB CMOS low noise amplifier for mode 1,Tun Zainal Azni Zulkifli; Arjuna Marzuki; Sohiful Anuar Zainol Murad,,,primeasia2017.txt
+7,2017,paper,Switching power control for multimode multiband power amplifier,Veeraiyah Thangasamy; Noor Ain Kamsani; Tun Zainal Azni Zulkifli,,,primeasia2017.txt
+7,2017,paper,Timing generator for 120fps CMOS image sensors on 0.13 μm CMOS technology,Wang Chee Yew; Suhaidi Shafie; Izhal Abdul Halin; Roslina Mohd Sidek,,,primeasia2017.txt
+7,2017,paper,Sensitivity of piezoresistive pressure sensor with inner diaphragm,Chua Kean Hong; Noor Faezah Ismail; Nurul Amziah Md Yunus; Desa Ahmad,,,primeasia2017.txt
+7,2017,paper,Analog signal path circuit for a four transistor pixel in standard 0.13μm CMOS technology,Suhaidi Shafie; Nurul Amziah Md Yunus; Ong Wei Chiek; Wang Chee Yew; Izhal Abdul Halin,,,primeasia2017.txt
+8,2018,paper,Design of High Speed Dynamic Comparator in 28nm CMOS,Yuan Cao; Chunming Zhang,,,primeasia2018.txt
+8,2018,paper,An 8-Bit High Speed Successive Approximation Analog-to-Digital Converter,Wang Pengyu; Gao Bo; Qian Zheng; Gang Min; Tan Ping,,,primeasia2018.txt
+8,2018,paper,Design of A CML Driver Circuit in 28 nm CMOS Process,Xinwei Lv; Chunming Zhang,,,primeasia2018.txt
+8,2018,paper,A simple SPICE model for Negative Capacitance Field-Effect Transistors and its applications,Chenglong Huang; Dongdong Hao; Liang Fang,,,primeasia2018.txt
+8,2018,paper,Design of an Energy-Autonomous Supply-Sensing Biosensor Platform Using Biofuel Cells and Human-Body-Communication Transmitter,Keisuke Kayano; Shunya Murakami; Maya Matsunaga; Keisuke Itakura; Atsuki Kobayashi; Kiichi Niitsu,,,primeasia2018.txt
+8,2018,paper,A Stochastic Oscillator Using Multiple Ring Oscillators and OR-Gate for Low Voltage Operation in 65 nm CMOS,Shunya Murakami; Kenya Hayashi; Shigeki Arata; Ge Xu; Dang Cong Bui; Atsuki Kobayashi; Kiichi Niitsu,,,primeasia2018.txt
+8,2018,paper,Gradualist and Case Experimental Design for Digital Clock Based on Pocket Laboratory,Shuqun Wang,,,primeasia2018.txt
+8,2018,paper,A Novel Design of a 47GHz Programmable Frequency Divider based on RLTSPC logic in 65nm CMOS,Xinlin Geng; Qian Xie; Zheng Wang,,,primeasia2018.txt
+8,2018,paper,In-Phase Error Self-Calibration For Silicon Microgyroscopes,Risheng Liu; Yang Zhao; Guoming Xia; Anping Qiu; Qin Shi; Yazhou Wang,,,primeasia2018.txt
+8,2018,paper,Enhanced Machine Learning Feature Selection Algorithm for Cardiac Arrhythmia in a Personal Healthcare Application,Su-Ya Jiang; Liang-Hung Wang,,,primeasia2018.txt
+8,2018,paper,Low-Complexity LDPC Decoder for 5G URLLC,Jian-Cheng Liu; Huan-Chun Wang; Chung-An Shen; Jih-Wei Lee,,,primeasia2018.txt
+8,2018,paper,Design and Implementation of Portable Sensory System for Air Pollution Monitoring Monitoring,Xuan Zhao; Siming Zuo; Rami Ghannam; Qammer H. Abbasi; Hadi Heidari,,,primeasia2018.txt
+8,2018,paper,Smart Multi-Sensory Ball for Water Quality Monitoring,Yusu Wang; Siming Zuo; Rami Ghannam; Hadi Heidari,,,primeasia2018.txt
+8,2018,paper,A compact Non-Invasive WearableVital Signal Monitoring System,Yuan Wei; Adnan Zahid; Hadi Heidari; Muhammad Imran; Qammer H. Abbasi,,,primeasia2018.txt
+8,2018,paper,A Compact Wearable System for Detection and Estimation of Open Wound Status In Diabetic Patient,Zhengnan Yuan; Jiaxing Huang; Zhiqin Zhao; Adnan Zahid; Hadi Heidari; Rami Ghannam; Qammer H. Abbasi,,,primeasia2018.txt
+8,2018,paper,A Compact Wearable System for Detection of Plantar Pressure for Diabetic Foot Prevention,Zihang You; Adnan Zahid; Hadi Heidari; Muhammad Imran; Qammer H. Abbasi,,,primeasia2018.txt
+8,2018,paper,Flexible RFID Patch for Food Spoilage Monitoring,Mengyao Yuan; Rami Ghannam; Petros Karadimas; Hadi Heidari,,,primeasia2018.txt
+8,2018,paper,Wireless Power Transfer for 3D Printed Unmanned Aerial Vehicle (UAV) Systems,Jiatai Chen; Rami Ghannam; Muhammad Imran; Hadi Heidari,,,primeasia2018.txt
+9,2019,paper,A Compact 10-bit Nonbinary Weighted Switched Capacitor Integrator Based SAR ADC Architecture,Kalpana G Bhat; T Laxminidhi; M S Bhat,,,primeasia2019.txt
+9,2019,paper,Analysis of LMS Gain Variation in DTC-Based Fractional-N Digital PLLs,Tuan Minh Vo,,,primeasia2019.txt
+9,2019,paper,A Time-based ADC for Read-Modify-Write in Ferroelectric-FET Based Pseudo-Crossbar Arrays,Gopabandhu Hota; Arijit Raychowdhury,,,primeasia2019.txt
+9,2019,paper,"A high efficiency, fast response buck converter for low voltage applications",M S Sunita; B S Rakshitha; K Sankirthana; Shashidhar Tantry,,,primeasia2019.txt
+9,2019,paper,A Unity-Gain FDNR Approach to a Six-Component Sinusoidal Oscillator Based on a Single Op-Amp,Navaneet Shukla; Banlue Srisuchinwong,,,primeasia2019.txt
+9,2019,paper,The simplest and efficient form of Spiking Neuron,Muralidhar Gadamsetty; Binsu J Kailath,,,primeasia2019.txt
+9,2019,paper,A HSMDAQ System for EstimatingTransfer Function of a DC motor,Falih S. M. Al Khafaji; W. Z. Wan Hasan; M. M. Isa; N. Sulaiman,,,primeasia2019.txt
+9,2019,paper,Efficient Approximate Image Processor with Low-part Stochastic Computing,Hounghun Joe; Youngmin Kim,,,primeasia2019.txt
+9,2019,paper,"RNS-To-Binary converters for New Three-moduli sets {2k, 2k-1, 2k(2k-1)+ 1} and {2k, 2k-1, 2k(2k-1)-1}",P. S. Phalguna; Dattaguru. V. Kamat; P. V. Ananda Mohan,,,primeasia2019.txt
+9,2019,paper,"Residue-to-Binary converters for the seven moduli set {2n-5-1, 2n-3-1, 2n-2+1, 2n-1-1, 2n-1+1, 2n, 2n+1} for n even",Madhavi Latha; Rashmi Ramesh Rachh; P. V. Ananda Mohan,,,primeasia2019.txt
+9,2019,paper,An Efficient Method for Finding All Characteristic Curves of Piecewise-Linear Resistive Circuits Using Integer Programming,Takumi Kuramoto; Kiyotaka Yamamura,,,primeasia2019.txt
+9,2019,paper,A Condition for Unbiased Direction-of-Arrival Estimation with Toeplitz Decorrelation Techniques,Andre Martin McDonald; Michaël Antonie van Wyk,,,primeasia2019.txt
+9,2019,paper,Algebraic Analysis of Toeplitz Decorrelation Techniques for Direction-of-Arrival Estimation,Frans Shafuda; Andre Martin McDonald; Michaël Antonie van Wyk; Jaco Versfeld,,,primeasia2019.txt
+9,2019,paper,A Power-Efficient Soft Error Hardened Latch Design with In-Situ Error Detection Capability,Saki Tajima; Masao Yanagisawa; Youhua Shi,,,primeasia2019.txt
+10,2021,session,PrimeAsia 2021,Mohd Nazim Bin Mohtar,,,primeasia2021.txt
+10,2021,paper,"A 585mV, 16.6fJ/cycle, 0.2μW Variation Tolerant Scannable Hybrid Flip-Flop in 65nm CMOS LSTP",Sayandip Kar; Anuj Grover,PrimeAsia 2021,,primeasia2021.txt
+10,2021,paper,A 65-nm CMOS 0.4 V 49.6 nW Voltage Monitor for Small-Form-Factor Biomedical IoT Applications,Xinyang Yu; Guowei Chen; Yue Wang; Xujiaming Chen; Kiichi Niitsu,PrimeAsia 2021,,primeasia2021.txt
+10,2021,paper,Double Deposition Technique of Thin Film Organic Semiconductor: Effect on Optical and Morphology Properties,Nur Zuraihan Abd Wahab; Mohd Nazim Mohtar; Ahmad Ghadafi Ismail; Roslina Mohd Sidek; Suhaidi Shafie; Muhammad. M. Ramli,PrimeAsia 2021,,primeasia2021.txt
+10,2021,paper,Review of 3D Networks-On-Chip Simulators and Plugins,Ahmed Abbas Jasim Al-Hchaimi; Wameedh Nazar Flayyih; Fazirulhisyam Hashim; Mohd Shahrizal Rusli; Fakhrul Zaman Rokhani,PrimeAsia 2021,,primeasia2021.txt
+11,2022,paper,A Dual Mode SAR ADC with Oversampling and Dithering for Extended Accuracy,Zhiqiang Luo; Hongyu Li; Junjie Jing; Yan Chen; Yutong Zhang; Fule Li,,,primeasia2022.txt
+11,2022,paper,A 12.87-dB Gain 10.5-dBm OPldB60-to-66-GHz LNA in 0.15-μm GaAs pHEMT Technology,Xuefeng Li; Yuting Wang; Tianxiang Wu; Yong Chen; Junyan Ren; Shunli Ma,,,primeasia2022.txt
+11,2022,paper,A 30% Power Reduction Circuit Design for NAND Flash by Utilizing 1.2V I/O Power Supply to Bitline Path,Hikaru Makino; Toru Tanzawa,,,primeasia2022.txt
+11,2022,paper,A Design and Implementation of a Control Circuit Using a Sensing Network for a Heat Source,Satrudhan K. Yadav; M. Ashraf Khan,,,primeasia2022.txt
+11,2022,paper,A Simple Synchronous Architecture for Angle of Arrival Estimation Based on Phase Interferometry,Antonello Florio; Claudio Talarico; Gianfranco Avitabile,,,primeasia2022.txt
+11,2022,paper,Hardware Implementation of Approximate Fixed-point Divider for Machine Learning Optimization Algorithm,Gandong Han; Weiyi Zhang; Liting Niu; Chun Zhang; Zhihua Wang; Ziqiang Wang,,,primeasia2022.txt
+11,2022,paper,Multi-dimensional Parameter Fitting Method for Device Aging Modeling,Qianqian Sang; Xinhuan Yang; Chuanzheng Wang; Shuo Wang; Liang Wang; Yuanfu Zhao,,,primeasia2022.txt
+11,2022,paper,A Dual-Mode Neural Stimulator with Two-Step Charge Balancing Scheme for Fast Residual Voltage Compensation,Zhi Chi; Lulu Wang; Lei Qian; Yongwei Lou; Yan Liu,,,primeasia2022.txt
+11,2022,paper,A 32-38GHz Full-360° Low-Phase-Error 6-bit Passive Phase Shifter in 0.15μm GaAs,Luyao Wang; Tianxiang Wu; Wenyang Liu; Yong Chen; Junyan Ren; Shunli Ma,,,primeasia2022.txt
+11,2022,paper,A Grid-connected Photovoltaic System Under Non-Uniform Irradiance Conditions,Imran Pervez; Charalampos Antoniadis; Hakim Ghazzai; Yehia Massoud,,,primeasia2022.txt
+11,2022,paper,A 14-Bit Pulse-Width Modulation Digital-to-Analog Converter for Industrial Sensors,Xinchao Zhong; Chiu-Wing Sham; Haiquan Li; Yan Li,,,primeasia2022.txt
+11,2022,paper,Low-Power CMOS Local-Feedback Amplifier Using Dynamic Biasing,Hiroki Sato; Shigetaka Takagi,,,primeasia2022.txt
+11,2022,paper,A 41-nW SAR ADC with a FIA-based Comparator and a Bulk-driven Latch for ECG Applications,Weijian Chen; Yanhan Zeng; Zhixian Li; Jingci Yang; Yongfu Li,,,primeasia2022.txt
+11,2022,paper,An Automated Impedance Enhancement Biopotential Recording Front-End Based on Mode Change Calibration Loop,Lulu Wang; Xinguo Wang; Huayue Song; Yongwei Lou; Yan Liu,,,primeasia2022.txt
+11,2022,paper,A 33-37GHz Two-Path Power Amplifier with>18-dB Gain and 26.7-dBm Psat in 150nm GaAs Process,Zhonghao Sun; Zhili Liu; Tianxiang Wu; Hao Yu; Yong Chen; Shunli Ma,,,primeasia2022.txt
+11,2022,paper,Gate-Driverless Wireless Power Transfer Circuits: a Gallium-Nitride (GaN) Colpitts Oscillator Compared with Its Silicon Counterpart,Bohao Zhang; Sang Lam,,,primeasia2022.txt
+11,2022,paper,A Pico-Second Timing System on a Chip (SoC) for Magnetostrictive Displacement Sensors (MDSs),Qin Ke; Zhouji Du; Hang Yu; Yan Li; Xinchao Zhong; Haiquan Li; Binjie Ge; Daoming Xi,,,primeasia2022.txt
+11,2022,paper,Fast-transient Capacitor-Less LDO in 0.18µm SOI Technology,Mali Gao; Xiaowu Cai; Yuexin Gao; Ruirui Xia; Bo Li,,,primeasia2022.txt
+11,2022,paper,An FPGA-Based High-Throughput Keypoint Detection Accelerator Using Convolutional Neural Network for Mobile Robot Applications,Jingyuan Li; Ye Liu; Kun Huang; Liang Zhou; Liang Chang; Jun Zhou,,,primeasia2022.txt
+11,2022,paper,A 320 FPS Pixel-Level Pipelined Stereo Vision Accelerator with Regional Optimization and Multi-direction Hole Filling,Ke Li; Xinyu Guan; Pingcheng Dong; Zhuoyu Chen; Lei Chen; Fengwei An,,,primeasia2022.txt
+11,2022,paper,Hardware Accelerator Design of Non-linear Optimization Correlative Scan Matching Algorithm in 2D LiDAR SLAM for Mobile Robots,Qianjin Wang; Ao Hu; Dongxiao Han; Yu Yu; Guoyi Yu; Yuwen Li; Chao Wang,,,primeasia2022.txt
+12,2023,paper,FPGA-targeted optimization approaches for SVM and CNN human activity recognition models using the HARTH and HAR70+ datasets,Kei Palabasan; Ramona Rajagopalan; Jean Marriz Manzano; Marc D. Rosales; Maria Theresa G. De Leon; John Richard E. Hizon,,,primeasia2023.txt
+12,2023,paper,A 4-kHz per °C High Linearity On-chip Temperature Sensor Implemented Using 40-nm CMOS Process,Ralph Gerard B. Sangalang; Chi-Lin Lee; You-Wei Shen; Celso B. Co; Chua-Chin Wang,,,primeasia2023.txt
+12,2023,paper,A 9-bit 2MS/s Set-and-Down Monotonic SAR ADC in 22nm-FDSOI for MEMS-based Thermoelectric Sensor Readout Interface Circuit,Maria Sophia C. Ralota; Arcel G. Leynes; Maria Theresa G. De Leon,,,primeasia2023.txt
+12,2023,paper,Exploring Early Timing Insights: The Impact of Parasitic Methodology,A Subba Ramkumar Reddy; P Lakshmi Sarvaani; Kritika Das; Vikramkumar Pudi,,,primeasia2023.txt
+12,2023,paper,"35 pW, 19.23 ppm/°C Dual Self-Regulated CMOS Voltage Reference for Energy Autonomous IoT Devices",Raghav Bansal; Sweta Tripathi; Shouri Chatterjee,,,primeasia2023.txt
+12,2023,paper,Digital Background Calibration Technique to Mitigate Vertical FPN in CMOS Image Sensors,Bibhudutta Satapathy; Pratham Chaurasia; Amandeep Kaur,,,primeasia2023.txt
+12,2023,paper,A Sensing Device for Highly Efficient Real-Time Road Condition Monitoring and Drive Assistance System,Aarya Sumuk; Qadeer A. Khan,,,primeasia2023.txt
+12,2023,paper,Enhancing Linearity and Efficiency in Multi-Bit MAC Computation for Convolution in DNNs Using SRAM Array,Vinod Pathloth; Kavitha Soundrapandiyan; B. S. Reniwal,,,primeasia2023.txt
+12,2023,paper,An Energy Efficient C-2C Charge-Sharing Based Analog Compute-In-Memory Architecture,Dinesh Kushwaha; Rajat Kohli; Jwalant Mishra; Jainendra Singh; Rajiv V Joshi; Sudeb Dasgupta; Anand Bulusu,,,primeasia2023.txt
+12,2023,paper,A Correlation Based Adaptation (CBA) for Efficient Implementation of Golomb-Rice Encoding,Vijay Joshi; Soham Maiti; Savio Sebastian; J Sheeba Rani; Dipika Simeria,,,primeasia2023.txt
+12,2023,paper,Analyzing Area and Latency Overhead in C and RTL Locked Designs,Praveen Karmakar; Divyanshu Nauni; Chandan Karfa,,,primeasia2023.txt
+12,2023,paper,Multi-Objective Super-Pipelining and Quantization for Computer Vision Systems,Yan-Xiang Liao; Yi-Te Yeh; Yang-Chi Chen; Zi-Wei Chen; Chao-Lieh Chen,,,primeasia2023.txt
+12,2023,paper,FPGA-based Acceleration of Arrhythmia Detection,Pathallapalli Hareesha; Thamballa Dheeraj; Daggupati Venkata N R Mohitananda Sanjay; Gundugonti Kishore Kumar,,,primeasia2023.txt
+12,2023,paper,TinyML Acoustic Classification using RAMAN Accelerator and Neuromorphic Cochlea,Adithya Krishna; H Shankaranarayanan; Hitesh Pavan Oleti; Anand Chauhan; André van Schaik; Mahesh Mehendale; Chetan Singh Thakur,,,primeasia2023.txt
+12,2023,paper,FPGA Enabled Deep Learning Accelerator For Multiclass Electrocardiogram Classification,Jaswanth Sai Podugu; Venu Kondragunta; Pranav Parshuram Bhavirisetty; V B K L Aruna,,,primeasia2023.txt
+12,2023,paper,Implementation of Reconfigurable Deep Learning Accelerator (RDLA) on PolarFire SoC,M Sudarshan Shenoy; M Ramesh Kini,,,primeasia2023.txt
+12,2023,paper,Deep Learning-based Channel Estimation on System on Chip,Syed Asrar Ul Haq; Bhavesh Prasad Dangwal; Anurag Gulati; Sumit Darak,,,primeasia2023.txt
+12,2023,paper,Approximate Multiplier for Optimized Power and Delay,Y. Harsha Vardhan; A. Madhumitha; Dhanush P. Kumar; Kirti S. Pande; S Kamatchi; Navin Kumar,,,primeasia2023.txt
+12,2023,paper,Leveraging PolarFire SoC for Heartbeat Classification Using Convolutional Neural Network,Rahul Barnwal; G Noble; Rajesh Kedia; S Kala; S Nalesh,,,primeasia2023.txt
+12,2023,paper,ADAS Pothole Detection System using FPGA,Bvn Nanda Kumar; Soham Girish Kulkarni; Shlok Kakkar; Kizheppatt Vipin,,,primeasia2023.txt
